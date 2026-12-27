@@ -1,0 +1,1050 @@
+<!-- ════════════════════════════════════════════════════════════════
+     SLIDES 01–11 · Opening, Part 1 (5 Shifts), Part 2 (Mobile)
+     ════════════════════════════════════════════════════════════════ -->
+
+<!-- SLIDE 01 · 0.1 Title & Hook -->
+<section class="slide active" data-sec="0" data-secname="00 · Opening &amp; Foundation" data-short="Opening" data-title="Title &amp; Hook: Information Systems Today" data-who="Hminh" data-code="0.1">
+  <div class="slide-inner full">
+    <div class="s01-grid">
+      <div class="s01-left">
+        <div class="kicker rv" style="--d:0">
+          <span>MIS · Chapter 1 · Part 1</span>
+          <span class="sep">/</span>
+          <span class="who">Presenter: Hminh</span>
+        </div>
+        <h1 class="s01-title rv" style="--d:1">
+          Information<br>Systems in<br><span>Global Business</span><br>Today
+        </h1>
+        <div class="s01-hook rv" style="--d:2">
+          <div class="label c" style="margin-bottom:.45em"><span class="dot"></span>Opening Question</div>
+          <p class="body" style="color:#fff">“If a company spends nearly <strong>$1 trillion</strong> on technology, does that guarantee it wins?”</p>
+          <p class="small" style="margin-top:.45em">Saunders &amp; Brynjolfsson: real IT value comes from <strong>changing how a firm is organized, managed, and how its people work</strong> — not just buying machines.</p>
+        </div>
+        <div class="chips rv" style="--d:3">
+          <span class="tag cy">Laudon &amp; Laudon (16e)</span>
+          <span class="tag am">Historical Data: 2017–2018</span>
+          <span class="tag dm">Group 2 · University Lecture</span>
+        </div>
+      </div>
+
+      <div class="s01-right mosaic tb rv" style="--d:2">
+        <div class="s01-hero-num">
+          <div class="label"><span class="dot"></span>U.S. Business IT Spend · 2017 Baseline</div>
+          <div class="stat glow">~$1<span class="unit">TRILLION</span></div>
+          <div class="small">Hardware, software &amp; telecom — plus <strong class="c-ct">+$143B</strong> on business consulting &amp; redesign (2017).</div>
+        </div>
+
+        <div class="s01-chart-box">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+            <span class="label c"><span class="dot"></span>IT Share of Capital Investment</span>
+            <span class="mono c-ct" style="font-size:max(11px,calc(var(--u)*1.3))">1999 → 2017</span>
+          </div>
+          <svg class="viz" viewBox="0 0 460 175" aria-label="IT share of total capital investment rising from 21% in 1999 to 33% in 2017">
+            <defs>
+              <linearGradient id="areaCy" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#00F0FF" stop-opacity=".35"/>
+                <stop offset="100%" stop-color="#00F0FF" stop-opacity=".02"/>
+              </linearGradient>
+            </defs>
+            <!-- Grid lines -->
+            <line x1="42" y1="30" x2="438" y2="30" stroke="#1E242D" stroke-dasharray="3 4"/>
+            <line x1="42" y1="70" x2="438" y2="70" stroke="#1E242D" stroke-dasharray="3 4"/>
+            <line x1="42" y1="110" x2="438" y2="110" stroke="#1E242D" stroke-dasharray="3 4"/>
+            <line x1="42" y1="142" x2="438" y2="142" stroke="#343A46"/>
+            <text x="34" y="34" text-anchor="end" fill="#767E8C" font-family="JetBrains Mono,monospace" font-size="11">35%</text>
+            <text x="34" y="74" text-anchor="end" fill="#767E8C" font-family="JetBrains Mono,monospace" font-size="11">25%</text>
+            <text x="34" y="114" text-anchor="end" fill="#767E8C" font-family="JetBrains Mono,monospace" font-size="11">15%</text>
+            <!-- Illustrative monotonic climb from 21% (1999) to 33% (2017) -->
+            <path d="M58,86 L152,72 L248,62 L344,48 L422,38 L422,142 L58,142 Z" fill="url(#areaCy)"/>
+            <path d="M58,86 L152,72 L248,62 L344,48 L422,38" fill="none" stroke="#00F0FF" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="58" cy="86" r="6" fill="#08090A" stroke="#7DF7FF" stroke-width="2.5"/>
+            <circle cx="422" cy="38" r="7" fill="#00F0FF"/>
+            <text x="58" y="62" text-anchor="middle" fill="#E8ECF0" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">21%</text>
+            <text x="414" y="22" text-anchor="end" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="26">33%</text>
+            <text x="58" y="162" text-anchor="middle" fill="#A6AEBA" font-family="JetBrains Mono,monospace" font-size="12">1999</text>
+            <text x="240" y="162" text-anchor="middle" fill="#767E8C" font-family="JetBrains Mono,monospace" font-size="11">≈ 1/3 OF ALL BUSINESS CAPITAL</text>
+            <text x="422" y="162" text-anchor="middle" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="12">2017</text>
+          </svg>
+        </div>
+
+        <div class="ph" style="border:none">
+          <img src="{{IMG:dc}}" alt="Enterprise data center server racks">
+          <div class="scan"></div>
+          <div class="cap"><b>INFRASTRUCTURE</b>{{CREDIT:dc}}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Good morning everyone. Before we explore any definitions, I want to start with a big number.</p>
+    <p>Back in <b>2017</b>, U.S. businesses spent nearly <b>one trillion dollars</b> on IT hardware, software, and telecommunications — plus another <b>$143 billion</b> on consulting just to redesign their business operations. Between 1999 and 2017, IT’s share of total capital investment climbed from <b>21% to 33%</b>.</p>
+    <p class="cue">[Pause 2 seconds and scan the room.]</p>
+    <p>Here is the question to keep in mind today: if a company spends almost a trillion dollars on technology, will it definitely win? Researchers <b>Saunders and Brynjolfsson</b> say no. Most of the real value of technology doesn’t come from just buying machines — it comes from changing how a company is organized, how it is managed, and how its people work together.</p>
+    <p class="bk">Note on data baseline: All headline figures on this slide reflect 2017–2018 textbook data from Laudon &amp; Laudon (16th Edition).</p>
+  </aside>
+</section>
+
+<!-- SLIDE 02 · 0.2A Core Foundations: Data→Info & IT vs IS -->
+<section class="slide" data-sec="0" data-secname="00 · Opening &amp; Foundation" data-short="Foundations" data-title="Data → Information &amp; IT vs. IS" data-who="Hminh" data-code="0.2A">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>00 · Foundation</span><span class="sep">/</span><span class="who">Hminh</span></div>
+      <h2 class="title">Two Quick Foundations: <span class="hl">Information</span> &amp; <span class="hl">Systems</span></h2>
+      <p class="lead">Before examining global shifts, distinguish raw facts from insight — and tools from the complete system.</p>
+    </div>
+
+    <div class="s02-grid">
+      <!-- Diagram #1: Data -> Information -->
+      <div class="panel tb rv" style="--d:1;gap:calc(var(--u)*1.0)">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label c"><span class="dot"></span>Diagram 01 · From Data to Information</span>
+          <span class="tag cy">Information Processing Cycle</span>
+        </div>
+        <svg class="viz" viewBox="0 0 1120 190" aria-label="Data flows through Input, Processing, and Output into meaningful Information, with a Feedback loop">
+          <defs>
+            <marker id="arCy" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+              <path d="M0,0 L9,4.5 L0,9 z" fill="#00F0FF"/>
+            </marker>
+            <marker id="arAm" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+              <path d="M0,0 L9,4.5 L0,9 z" fill="#FFB300"/>
+            </marker>
+          </defs>
+          <!-- Box 1: Data -->
+          <rect x="20" y="30" width="185" height="96" fill="#0E1216" stroke="#343A46" stroke-width="1.5"/>
+          <text x="112" y="64" text-anchor="middle" fill="#A6AEBA" font-family="JetBrains Mono,monospace" font-size="13" letter-spacing="2">RAW INPUT</text>
+          <text x="112" y="96" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="30">DATA</text>
+          <text x="112" y="116" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">Raw unorganized facts</text>
+
+          <!-- Arrow 1 -->
+          <line x1="205" y1="78" x2="262" y2="78" stroke="#00F0FF" stroke-width="2" marker-end="url(#arCy)"/>
+
+          <!-- Container: System -->
+          <rect x="272" y="18" width="560" height="120" fill="rgba(0,240,255,0.04)" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="6 5"/>
+          <text x="552" y="38" text-anchor="middle" fill="#00F0FF" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2.5">INFORMATION SYSTEM ACTIVITIES</text>
+
+          <!-- Input / Processing / Output -->
+          <rect x="294" y="52" width="150" height="68" fill="#0C1116" stroke="#25343F" stroke-width="1.5"/>
+          <text x="369" y="83" text-anchor="middle" fill="#7DF7FF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="22">INPUT</text>
+          <text x="369" y="106" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">Capture raw facts</text>
+
+          <line x1="444" y1="86" x2="472" y2="86" stroke="#00F0FF" stroke-width="2" marker-end="url(#arCy)"/>
+
+          <rect x="478" y="52" width="154" height="68" fill="#0C1116" stroke="#00F0FF" stroke-width="1.5"/>
+          <text x="555" y="83" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="21">PROCESSING</text>
+          <text x="555" y="106" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">Convert &amp; classify</text>
+
+          <line x1="632" y1="86" x2="660" y2="86" stroke="#00F0FF" stroke-width="2" marker-end="url(#arCy)"/>
+
+          <rect x="666" y="52" width="144" height="68" fill="#0C1116" stroke="#25343F" stroke-width="1.5"/>
+          <text x="738" y="83" text-anchor="middle" fill="#7DF7FF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="22">OUTPUT</text>
+          <text x="738" y="106" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">Deliver to users</text>
+
+          <!-- Arrow 2 -->
+          <line x1="832" y1="78" x2="886" y2="78" stroke="#00F0FF" stroke-width="2" marker-end="url(#arCy)"/>
+
+          <!-- Box 3: Information -->
+          <rect x="896" y="30" width="204" height="96" fill="rgba(0,240,255,0.09)" stroke="#00F0FF" stroke-width="2"/>
+          <text x="998" y="64" text-anchor="middle" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="13" letter-spacing="2">MEANINGFUL</text>
+          <text x="998" y="96" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="28">INFORMATION</text>
+          <text x="998" y="116" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="13">Useful for decisions</text>
+
+          <!-- Feedback Loop -->
+          <path d="M998,126 L998,166 L369,166 L369,126" fill="none" stroke="#FFB300" stroke-width="2" class="flowline" marker-end="url(#arAm)"/>
+          <rect x="598" y="152" width="166" height="26" fill="#08090A" stroke="#FFB300" stroke-width="1"/>
+          <text x="681" y="170" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="12" font-weight="600" letter-spacing="2">FEEDBACK LOOP</text>
+        </svg>
+      </div>
+
+      <!-- Bottom Row: IT vs IS House SVG + Literacy Panel -->
+      <div class="s02-bottom">
+        <div class="panel hot tb rv" style="--d:2;gap:calc(var(--u)*1.0)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="label c"><span class="dot"></span>Diagram 02 · IT vs. Information Systems</span>
+            <span class="tag am">Analogy: Materials vs. House</span>
+          </div>
+          <svg class="viz" viewBox="0 0 700 265" aria-label="IT as building materials versus IS as the complete house made of Organizations, Management, and Technology">
+            <!-- Left: IT -->
+            <rect x="18" y="34" width="230" height="205" fill="#0B0E12" stroke="#343A46" stroke-width="1.5"/>
+            <text x="133" y="64" text-anchor="middle" fill="#A6AEBA" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2">TOOLS ONLY</text>
+            <text x="133" y="98" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="36">IT</text>
+            <text x="133" y="122" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="15">Bricks, nails &amp; timber</text>
+            <!-- Tool tiles -->
+            <rect x="44" y="142" width="178" height="36" fill="#131820" stroke="#343A46"/>
+            <text x="133" y="165" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="15">Hardware Devices</text>
+            <rect x="44" y="186" width="178" height="36" fill="#131820" stroke="#343A46"/>
+            <text x="133" y="209" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="15">Software Applications</text>
+
+            <!-- ≠ Symbol -->
+            <text x="278" y="148" text-anchor="middle" fill="#FFB300" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="44">≠</text>
+
+            <!-- Right: IS House -->
+            <polygon points="320,86 498,8 676,86" fill="rgba(0,240,255,0.12)" stroke="#00F0FF" stroke-width="2"/>
+            <text x="498" y="72" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16" letter-spacing="0.8">IS · THE COMPLETE HOUSE</text>
+            <rect x="330" y="86" width="336" height="153" fill="rgba(0,240,255,0.03)" stroke="#00F0FF" stroke-width="1.8"/>
+            <!-- 3 Pillars of IS -->
+            <rect x="348" y="106" width="94" height="114" fill="#0E141B" stroke="#7DF7FF" stroke-width="1.4"/>
+            <text x="395" y="145" text-anchor="middle" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="11">DIM 01</text>
+            <text x="395" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="14">ORGANI-</text>
+            <text x="395" y="191" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="14">ZATIONS</text>
+
+            <rect x="451" y="106" width="94" height="114" fill="#0E141B" stroke="#FFB300" stroke-width="1.4"/>
+            <text x="498" y="145" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11">DIM 02</text>
+            <text x="498" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="14">MANAGE-</text>
+            <text x="498" y="191" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="14">MENT</text>
+
+            <rect x="554" y="106" width="94" height="114" fill="#0E141B" stroke="#00FF6A" stroke-width="1.4"/>
+            <text x="601" y="145" text-anchor="middle" fill="#00FF6A" font-family="JetBrains Mono,monospace" font-size="11">DIM 03</text>
+            <text x="601" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="14">TECH-</text>
+            <text x="601" y="191" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="600" font-size="14">NOLOGY</text>
+          </svg>
+        </div>
+
+        <div class="panel rv" style="--d:3;justify-content:space-between;gap:calc(var(--u)*1.4)">
+          <div>
+            <div class="label am" style="margin-bottom:.7em"><span class="dot"></span>Critical Mindset Shift</div>
+            <h3 class="h3">Computer Literacy <span class="c-amber">vs.</span> IS Literacy</h3>
+          </div>
+          <div style="display:grid;gap:calc(var(--u)*1.1)">
+            <div class="vs-item" style="border-left:2px solid var(--line-c);padding:calc(var(--u)*1.1) calc(var(--u)*1.4)">
+              <span class="label">Computer Literacy</span>
+              <span class="small">Knowing how to operate hardware and software tools alone.</span>
+            </div>
+            <div class="vs-item perk" style="padding:calc(var(--u)*1.1) calc(var(--u)*1.4)">
+              <span class="label gr">Information Systems Literacy</span>
+              <span class="small" style="color:var(--white)">Understanding <strong>all three dimensions</strong>: Organizations, Management, and Technology working together.</span>
+            </div>
+          </div>
+          <div class="src-note">Laudon &amp; Laudon (16e), Ch. 1 · pp. 18–19</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Before we go on, let’s cover two quick basics so everyone shares the same foundation.</p>
+    <p>First: <b>data</b> are just raw facts — like individual receipts scanned at a checkout counter. Once we pass data through <b>input, processing, and output</b> — with a <b>feedback</b> loop to refine decisions — it becomes <b>information</b> that is meaningful and useful to managers.</p>
+    <p>Second: <b>IT is not the same as IS</b>. Think of IT — hardware and software — as bricks, nails, and timber. An <b>Information System (IS)</b> is the complete house. It combines three dimensions: <b>Organizations, Management, and Technology</b>.</p>
+    <p>That’s why modern managers need <b>Information Systems Literacy</b> — understanding all three dimensions — rather than just Computer Literacy (knowing how to use a computer).</p>
+  </aside>
+</section>
+
+<!-- SLIDE 03 · 0.2B Opening Case: PCL Construction -->
+<section class="slide" data-sec="0" data-secname="00 · Opening &amp; Foundation" data-short="PCL Case" data-title="Opening Case: PCL Construction" data-who="Hminh" data-code="0.2B">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>00 · Opening Case</span><span class="sep">/</span><span class="who">Hminh</span></div>
+      <h2 class="title">Case in Action: <span class="hl">PCL Construction</span></h2>
+      <p class="lead">Turning a 30–40 day paper bottleneck into a real-time cloud operations system.</p>
+    </div>
+
+    <div class="s03-grid">
+      <div class="ph tb rv" style="--d:1">
+        <img src="{{IMG:pcl}}" alt="Large-scale construction site with tower cranes and structural concrete">
+        <div class="scan"></div>
+        <div class="badge"><span class="tag cy">Industry: Construction Management</span></div>
+        <div class="coords">SITE TELEMETRY<br>STATUS: CLOUD LIVE</div>
+        <div class="cap"><b>PCL CONSTRUCTION</b>{{CREDIT:pcl}}</div>
+      </div>
+
+      <div class="s03-right">
+        <div class="s03-compare rv" style="--d:2">
+          <div>
+            <div class="label rd" style="margin-bottom:.5em"><span class="dot"></span>Before · Paper-Heavy</div>
+            <div class="stat md c-red">30–40 <span class="unit" style="color:var(--red)">DAYS</span></div>
+            <p class="small" style="margin-top:.45em">Paper drawings &amp; status updates delayed reaching architects, engineers, and site managers.</p>
+          </div>
+          <div class="vs-arr">
+            <svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 10h22M16 3l7 7-7 7"/></svg>
+          </div>
+          <div>
+            <div class="label gr" style="margin-bottom:.5em"><span class="dot"></span>After · Microsoft Azure Cloud</div>
+            <div class="stat md c-green">80% <span class="unit" style="color:var(--green)">SAVED</span></div>
+            <p class="small" style="margin-top:.45em">Backup cost reduction with centralized digital drawings &amp; instant cross-site tracking.</p>
+          </div>
+        </div>
+
+        <div class="panel hot tb rv" style="--d:3;gap:calc(var(--u)*1.4);justify-content:center">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="label c"><span class="dot"></span>Illustrative Real-Time Traffic-Light Dashboard</span>
+            <span class="tag gr">Concept UI</span>
+          </div>
+          <div style="display:grid;gap:calc(var(--u)*1.15)">
+            <div class="tl-row" style="padding:calc(var(--u)*1.15) calc(var(--u)*1.3)">
+              <div><span class="tl-dot g"></span><strong class="small" style="color:#fff">Structural Drawings Sync</strong></div>
+              <div class="tl-bar"><i style="width:94%;background:var(--green)"></i></div>
+              <span class="mono c-green xs">ON TRACK</span>
+            </div>
+            <div class="tl-row" style="padding:calc(var(--u)*1.15) calc(var(--u)*1.3)">
+              <div><span class="tl-dot y"></span><strong class="small" style="color:#fff">Field Material Approvals</strong></div>
+              <div class="tl-bar"><i style="width:68%;background:var(--amber)"></i></div>
+              <span class="mono c-amber xs">REVIEW</span>
+            </div>
+            <div class="tl-row" style="padding:calc(var(--u)*1.15) calc(var(--u)*1.3)">
+              <div><span class="tl-dot r"></span><strong class="small" style="color:#fff">Site Delay Flagged</strong></div>
+              <div class="tl-bar"><i style="width:36%;background:var(--red)"></i></div>
+              <span class="mono c-red xs">ACTION</span>
+            </div>
+          </div>
+          <div class="small">Azure cloud is the <strong>IT</strong> tool; new site rules, team coordination &amp; manager response make it a full <strong>IS</strong>.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch rv" style="--d:4">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Lesson</span>
+        <span>Moving from paper to cloud didn’t just save backup costs — it gave managers instant visibility to fix delays immediately.</span>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Let’s make that concrete with <b>PCL Construction</b>.</p>
+    <p>Before modernizing, paper-heavy updates took <b>30 to 40 days</b> to reach the right decision-makers. Then PCL moved its drawings and project tracking onto <b>Microsoft Azure Cloud</b>. They cut backup costs by <b>80 percent</b> and gave managers a <b>real-time traffic-light dashboard</b> to spot delays and act immediately.</p>
+    <p class="bk">Note: The traffic-light UI panel on the right is an illustrative visual representation of the dashboard concept described in the source materials — it does not show proprietary PCL internal metrics.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 04 · 0.3 Story Map -->
+<section class="slide" data-sec="0" data-secname="00 · Opening &amp; Foundation" data-short="Story Map" data-title="Story Map: 4 Parts, 1 Logic Chain" data-who="Hminh" data-code="0.3">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>00 · Roadmap</span><span class="sep">/</span><span class="who">Hminh → Team</span></div>
+      <h2 class="title">Four Parts, <span class="hl">One Logic Chain</span></h2>
+      <p class="lead">Select any module below to jump directly — from market shifts to mobile tests, global scale, and the digital firm.</p>
+    </div>
+
+    <div class="story-grid">
+      <button type="button" class="panel tb story-card rv" style="--d:1;text-align:left" data-goto="5">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start">
+          <div class="story-num">01</div>
+          <span class="tag cy">Mike</span>
+        </div>
+        <div>
+          <div class="label c" style="margin-bottom:.5em"><span class="dot"></span>What’s Changing?</div>
+          <h3 class="h3">What’s New in MIS</h3>
+          <p class="small" style="margin-top:.55em">3 interconnected forces &amp; the 5 major shifts driving a domino effect across business.</p>
+        </div>
+        <div class="mono xs c-ct">Slides 05–08 →</div>
+      </button>
+
+      <button type="button" class="panel tb story-card rv" style="--d:2;text-align:left" data-goto="9">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start">
+          <div class="story-num">02</div>
+          <span class="tag am">Kin</span>
+        </div>
+        <div>
+          <div class="label am" style="margin-bottom:.5em"><span class="dot"></span>Can Mobile Run a Firm?</div>
+          <h3 class="h3">The iPhone Test</h3>
+          <p class="small" style="margin-top:.55em">Real enterprise mobile cases, BYOD trade-offs, and the iceberg back-end behind every screen.</p>
+        </div>
+        <div class="mono xs c-ct">Slides 09–13 →</div>
+      </button>
+
+      <button type="button" class="panel tb story-card rv" style="--d:3;text-align:left" data-goto="14">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start">
+          <div class="story-num">03</div>
+          <span class="tag gr">Thành</span>
+        </div>
+        <div>
+          <div class="label gr" style="margin-bottom:.5em"><span class="dot"></span>Global Scale</div>
+          <h3 class="h3">A Flattened World</h3>
+          <p class="small" style="margin-top:.55em">How near-zero cross-border IT costs create both borderless competition and 24/7 opportunities.</p>
+        </div>
+        <div class="mono xs c-ct">Slides 14–17 →</div>
+      </button>
+
+      <button type="button" class="panel tb story-card rv" style="--d:4;text-align:left" data-goto="18">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start">
+          <div class="story-num">04</div>
+          <span class="tag cy">Chí Kiên</span>
+        </div>
+        <div>
+          <div class="label c" style="margin-bottom:.5em"><span class="dot"></span>Where Are We Heading?</div>
+          <h3 class="h3">The Digital Firm</h3>
+          <p class="small" style="margin-top:.55em">What, How, Why (6 strategic objectives), and At What Cost (5 moral dimensions &amp; wrap-up).</p>
+        </div>
+        <div class="mono xs c-ct">Slides 18–22 →</div>
+      </button>
+    </div>
+
+    <div class="punch rv" style="--d:5">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Transition</span>
+        <span>“With one-third of capital investment now flowing into IT, what specific NEW shifts are rewriting how businesses operate today?”</span>
+      </div>
+      <span class="next-tag">Next: Mike →</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Now that we know the basics, our four parts fit into one simple story.</p>
+    <p>First, <b>Mike</b> will share the five big changes shaping business today. Next, <b>Kin</b> will pressure-test the mobile trend with the iPhone question. After that, <b>Thành</b> will show how the Internet leveled the playing field worldwide. Finally, <b>Chí Kiên</b> will tie it all together with the rise of the digital firm.</p>
+    <p class="tr">Transition to Part 1 (Mike): “With one-third of capital investment now flowing into IT, what specific NEW shifts are rewriting how businesses operate today? Mike will walk us through the five major changes.”</p>
+  </aside>
+</section>
+
+<!-- SLIDE 05 · 1.1 Three Interconnected Forces & Scale Context -->
+<section class="slide" data-sec="1" data-secname="01 · What’s New in MIS?" data-short="3 Forces" data-title="Three Interconnected Forces &amp; Scale" data-who="Mike" data-code="1.1">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>01 · What’s New in MIS</span><span class="sep">/</span><span class="who">Mike</span></div>
+      <h2 class="title">Three <span class="hl">Interconnected Forces</span> &amp; Global Scale</h2>
+      <p class="lead">Business transformation happens only when technology, management, and processes evolve together.</p>
+    </div>
+
+    <div class="s05-grid">
+      <!-- Diagram #3: 3 Forces Triad -->
+      <div class="panel hot tb rv" style="--d:1;gap:calc(var(--u)*.9)">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label c"><span class="dot"></span>Diagram 03 · 3 Transformation Forces (p. 7)</span>
+          <span class="tag dm">Not the 3 IS dims</span>
+        </div>
+        <svg class="viz" viewBox="0 0 540 365" aria-label="Triad diagram linking Technology, Management, and Business Processes">
+          <!-- Outer soft orbit -->
+          <circle cx="270" cy="195" r="132" fill="none" stroke="#1E2630" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <!-- Connecting triangle edges -->
+          <line x1="270" y1="68" x2="112" y2="288" stroke="#00F0FF" stroke-width="2" class="flowline"/>
+          <line x1="270" y1="68" x2="428" y2="288" stroke="#00F0FF" stroke-width="2" class="flowline"/>
+          <line x1="112" y1="288" x2="428" y2="288" stroke="#00F0FF" stroke-width="2" class="flowline"/>
+          <!-- Center hub -->
+          <circle cx="270" cy="208" r="46" fill="rgba(0,240,255,0.1)" stroke="#00F0FF" stroke-width="1.8"/>
+          <text x="270" y="204" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="14">MIS</text>
+          <text x="270" y="222" text-anchor="middle" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="11">VALUE</text>
+
+          <!-- Top node: Technology -->
+          <rect x="155" y="18" width="230" height="78" fill="#0D1217" stroke="#00F0FF" stroke-width="2"/>
+          <text x="270" y="45" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="20">TECHNOLOGY</text>
+          <text x="270" y="70" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="14">New digital tools</text>
+          <text x="270" y="87" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">&amp; innovations</text>
+
+          <!-- Bottom-left node: Management -->
+          <rect x="14" y="256" width="214" height="84" fill="#0D1217" stroke="#FFB300" stroke-width="2"/>
+          <text x="121" y="284" text-anchor="middle" fill="#FFB300" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="20">MANAGEMENT</text>
+          <text x="121" y="309" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="14">New ways of deciding</text>
+          <text x="121" y="328" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">&amp; leading teams</text>
+
+          <!-- Bottom-right node: Business Processes -->
+          <rect x="312" y="256" width="214" height="84" fill="#0D1217" stroke="#00FF6A" stroke-width="2"/>
+          <text x="419" y="284" text-anchor="middle" fill="#00FF6A" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="19">BUSINESS PROCESSES</text>
+          <text x="419" y="309" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="14">New ways of operating</text>
+          <text x="419" y="328" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="13">&amp; creating value</text>
+        </svg>
+      </div>
+
+      <!-- 2017-2018 Scale Context -->
+      <div class="rv" style="display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:calc(var(--u)*1.0);min-height:0;--d:2">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label"><span class="dot"></span>Digital Scale Context</span>
+          <span class="tag am">2017–2018 Textbook Baseline</span>
+        </div>
+        <div class="scale-grid">
+          <div class="scale-cell">
+            <div class="stat sm c-cyan">&gt;269M</div>
+            <div class="small">U.S. mobile users (<strong>81%</strong> of pop.)</div>
+          </div>
+          <div class="scale-cell">
+            <div class="stat sm">200M</div>
+            <div class="small">U.S. social network users</div>
+          </div>
+          <div class="scale-cell">
+            <div class="stat sm c-ct">&gt;2B</div>
+            <div class="small">Facebook users worldwide</div>
+          </div>
+          <div class="scale-cell">
+            <div class="stat sm">&gt;140M</div>
+            <div class="small">Registered <span class="mono">.com</span> websites</div>
+          </div>
+          <div class="scale-cell">
+            <div class="stat sm c-green">44M+</div>
+            <div class="small">FedEx (<strong>16M</strong>) &amp; UPS (<strong>&gt;28M</strong>) packages / day</div>
+          </div>
+          <div class="scale-cell">
+            <div class="stat sm c-amber">~5 EB/yr</div>
+            <div class="small">New digital data (≈ 37,000 Libraries of Congress)</div>
+          </div>
+        </div>
+        <div class="src-note">Source: Laudon &amp; Laudon (16e), 2017–2018 data. Historical scale snapshot.</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Thank you, Hminh! As Hminh just mentioned, buying new technology does not automatically make a business successful. Real value comes from how companies use technology to change the way they work.</p>
+    <p>Our textbook highlights <b>three interconnected forces</b> driving transformation: <b>Technology</b> (new tools), <b>Management</b> (how people decide and lead), and <b>Business Processes</b> (how companies create and deliver value).</p>
+    <p>The scale numbers on the right show the 2017–2018 baseline from Laudon &amp; Laudon (16e): over 269 million U.S. mobile users, 2 billion+ Facebook users, more than 140 million .com sites, FedEx and UPS shipping over 44 million packages daily combined, and roughly 5 exabytes of new digital data each year.</p>
+    <p class="bk">Precision check for Q&amp;A: Do not confuse these <b>3 transformation forces</b> (p. 7: Technology, Management, Business Processes) with the <b>3 dimensions of an IS</b> shown on Slide 02 (pp. 18–19: Organizations, Management, Technology).</p>
+  </aside>
+</section>
+
+<!-- SLIDE 06 · 1.2 External Shifts (Changes 1–3) -->
+<section class="slide" data-sec="1" data-secname="01 · What’s New in MIS?" data-short="Changes 1–3" data-title="External Shifts: Technology &amp; Markets" data-who="Mike" data-code="1.2">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>01 · What’s New in MIS · External</span><span class="sep">/</span><span class="who">Mike</span></div>
+      <h2 class="title">External Shifts: <span class="hl">Technology &amp; Markets</span> <span class="soft">(Changes 1–3)</span></h2>
+    </div>
+
+    <div class="shifts-3">
+      <!-- Change 1 -->
+      <div class="panel tb shift-card rv" style="--d:1">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label c"><span class="dot"></span>Change 01 · The Engine</span>
+          <span class="tag cy">IT Innovations</span>
+        </div>
+        <div class="ph shift-media">
+          <img src="{{IMG:dc}}" alt="Data center racks supporting cloud and enterprise analytics">
+          <div class="cap"><b>CLOUD &amp; SCALE</b>{{CREDIT:dc}}</div>
+        </div>
+        <h3 class="h3">Wave of Digital Tools</h3>
+        <div class="chips">
+          <span class="chip"><i></i>Cloud Computing</span>
+          <span class="chip"><i></i>Mobile Digital Platforms</span>
+          <span class="chip"><i></i>Big Data &amp; IoT</span>
+          <span class="chip"><i></i>Analytics &amp; Machine Learning</span>
+          <span class="chip"><i></i>Social Networks for Managers</span>
+        </div>
+        <p class="xs">Enable firms to operate faster, smarter, and in entirely new ways — moving from local servers to real-time cloud insight.</p>
+      </div>
+
+      <!-- Change 2 -->
+      <div class="panel tb shift-card rv" style="--d:2">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label am"><span class="dot"></span>Change 02 · Value Creation</span>
+          <span class="tag am">New Models</span>
+        </div>
+        <div class="shift-logo-box">
+          <img src="{{IMG:netflix}}" alt="Netflix logo">
+        </div>
+        <h3 class="h3">Disrupting Distribution</h3>
+        <ul class="ticks am small">
+          <li><strong>Netflix:</strong> Shifted from streaming → producing <strong>~1,000 original series</strong> (<strong>&gt;125M</strong> global subscribers, 2018).</li>
+          <li><strong>Apple iTunes &amp; Amazon:</strong> Digital video distribution — iTunes captured <strong>67%</strong> of movie &amp; TV downloads.</li>
+        </ul>
+        <div class="src-note">Source: Laudon &amp; Laudon (16e), 2018 data. {{CREDIT:netflix}}</div>
+      </div>
+
+      <!-- Change 3 -->
+      <div class="panel tb shift-card rv" style="--d:3">
+        <div style="display:flex;flex-direction:column;gap:calc(var(--u)*1.35)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="label gr"><span class="dot"></span>Change 03 · Scale &amp; Services</span>
+            <span class="tag gr">E-Commerce</span>
+          </div>
+          <svg viewBox="0 0 360 190" class="shift-media" style="width:100%;display:block" aria-label="E-commerce growing from 700 billion in 2017 to 950 billion projected 2020, with mobile at 229 billion">
+            <rect x="0" y="0" width="360" height="190" fill="#090C10" stroke="#1E242D"/>
+            <text x="16" y="28" fill="#767E8C" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.4">U.S. RETAIL E-COMMERCE (USD)</text>
+            <!-- 2017 -->
+            <text x="16" y="70" fill="#A6AEBA" font-family="JetBrains Mono,monospace" font-size="12">2017</text>
+            <rect x="70" y="50" width="180" height="28" fill="rgba(0,240,255,0.24)" stroke="#00F0FF"/>
+            <text x="260" y="70" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="17">~$700B</text>
+            <!-- 2020 proj -->
+            <text x="16" y="114" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="12">2020p</text>
+            <rect x="70" y="94" width="220" height="28" fill="rgba(0,255,106,0.22)" stroke="#00FF6A"/>
+            <text x="298" y="114" fill="#00FF6A" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">~$950B</text>
+            <!-- Mobile -->
+            <text x="16" y="158" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="12">Mob.</text>
+            <rect x="70" y="138" width="90" height="28" fill="rgba(255,179,0,0.22)" stroke="#FFB300"/>
+            <text x="170" y="158" fill="#FFB300" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">$229B (+30%/yr)</text>
+          </svg>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:calc(var(--u)*1.0);flex:1">
+          <h3 class="h3">Beyond Selling Goods</h3>
+          <ul class="ticks gr small">
+            <li><strong>Services-based:</strong> Apple Music, Facebook, YouTube, Twitter, Tumblr — disrupting ads &amp; media.</li>
+            <li><strong>Mobile driver:</strong> <strong>85%</strong> of Facebook users access via mobile devices.</li>
+          </ul>
+          <span class="src-note" style="margin-top:auto">2017 actuals &amp; 2020 projection (Laudon &amp; Laudon 16e).</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Let’s split the five major shifts into two groups: three happening outside in technology and markets, and two inside the company.</p>
+    <p><b>First: IT Innovations.</b> Cloud computing, mobile digital platforms, Big Data, the Internet of Things, machine learning, and social networks used by managers are the engine. Cloud lets companies access data online instead of managing everything locally; Big Data reveals customer patterns for better decisions.</p>
+    <p><b>Second: New Business Models.</b> When technology changes, how companies make money changes too. Netflix moved from streaming into producing roughly 1,000 original series, surpassing 125 million global subscribers in 2018. Meanwhile, Apple iTunes captured 67% of movie and TV downloads.</p>
+    <p><b>Third: E-Commerce Expansion.</b> E-commerce is no longer just selling physical goods online — it has shifted heavily into digital services and mobile content. Keep mobile deep-dives for Kin in Part 2; notice here that U.S. retail e-commerce stood around $700B in 2017 (projected $950B for 2020), with mobile at $229B growing 30% a year, and 85% of Facebook users connecting on mobile.</p>
+    <p class="tr">Relatable spoken example for class: Platforms like <b>Shopee</b> and <b>TikTok Shop</b> extend this same logic by blending entertainment, social media, and instant shopping in one app.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 07 · 1.3 Internal Shifts (Changes 4–5) -->
+<section class="slide" data-sec="1" data-secname="01 · What’s New in MIS?" data-short="Changes 4–5" data-title="Internal Shifts: Management &amp; Organization" data-who="Mike" data-code="1.3">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>01 · What’s New in MIS · Internal</span><span class="sep">/</span><span class="who">Mike</span></div>
+      <h2 class="title">Internal Shifts: <span class="hl">Management &amp; Organization</span> <span class="soft">(Changes 4–5)</span></h2>
+      <p class="lead">External pressure forces companies to transform both how leaders work and how organizations are built.</p>
+    </div>
+
+    <div class="s07-grid">
+      <!-- Shift 4 -->
+      <div class="panel hot tb s07-card rv" style="--d:1">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.7em">
+            <span class="label c"><span class="dot"></span>Change 04 · How Leaders Work</span>
+            <span class="tag cy">Management</span>
+          </div>
+          <h3 class="h3">Tools &amp; Information for Managers</h3>
+        </div>
+
+        <div class="s07-row">
+          <div>
+            <div class="label rd" style="margin-bottom:.25em">Old Reality</div>
+            <div class="small">Delayed reports &amp; the <strong class="c-red">“fog of confusion”</strong></div>
+          </div>
+          <span class="mono c-cyan">→</span>
+          <div>
+            <div class="label gr" style="margin-bottom:.25em">New Reality</div>
+            <div class="small"><strong>Real-time data</strong> via enterprise-wide IS</div>
+          </div>
+        </div>
+
+        <ul class="ticks body">
+          <li><strong>“Management is going mobile”</strong> via smartphones, tablets &amp; high-speed Wi-Fi.</li>
+          <li><strong>Real-time visibility:</strong> Managers monitor performance and act quickly without waiting for weekly printouts.</li>
+          <li><strong>Digital collaboration:</strong> Internal social networks, wikis, and blogs accelerate team alignment.</li>
+        </ul>
+
+        <div class="chips">
+          <span class="chip"><i></i>Mobile</span>
+          <span class="chip"><i></i>Connected</span>
+          <span class="chip"><i></i>Data-Driven</span>
+        </div>
+      </div>
+
+      <!-- Shift 5 -->
+      <div class="panel am-hot tb am s07-card rv" style="--d:2">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.7em">
+            <span class="label am"><span class="dot"></span>Change 05 · How Companies Are Built</span>
+            <span class="tag am">Organization</span>
+          </div>
+          <h3 class="h3">Structure, Culture &amp; Agility</h3>
+        </div>
+
+        <div class="s07-row">
+          <div>
+            <div class="label rd" style="margin-bottom:.25em">Traditional Firm</div>
+            <div class="small">Strict hierarchy &amp; fixed job titles</div>
+          </div>
+          <span class="mono c-amber">→</span>
+          <div>
+            <div class="label am" style="margin-bottom:.25em">Modern Firm</div>
+            <div class="small"><strong>Skills &amp; competencies</strong> &gt; job titles</div>
+          </div>
+        </div>
+
+        <ul class="ticks am body">
+          <li><strong>Flatter structures:</strong> Less emphasis on hierarchy → multi-role, collaborative teams.</li>
+          <li><strong>Faster, sharper decisions:</strong> Adaptable to technological and cultural change.</li>
+          <li><strong>Mandatory two-way dialogue:</strong> Social media links firms directly to customer feedback.</li>
+        </ul>
+
+        <div class="chips">
+          <span class="chip am"><i></i>Multi-Role Teams</span>
+          <span class="chip am"><i></i>Two-Way Dialogue</span>
+          <span class="chip am"><i></i>21st-Century Digital Firm</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch rv" style="--d:3">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Distinction</span>
+        <span>Change #4 transforms <strong>leaders’ tools &amp; information</strong>; Change #5 transforms the <strong>entire firm’s structure &amp; culture</strong>.</span>
+      </div>
+      <span class="next-tag">Sets up Part 4 →</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Now let’s move inside the firm. Keep a clear boundary between Change 4 and Change 5.</p>
+    <p><b>Change 4 (Management Changes)</b> is about the <i>tools and information leaders use</i>. With smartphones, tablets, and high-speed Wi-Fi, management is going mobile. Enterprise-wide information systems lift managers out of the “fog of confusion” with real-time data, while internal social networks, wikis, and blogs make collaboration instant.</p>
+    <p><b>Change 5 (Changes in Firms &amp; Organizations)</b> is about the <i>structure and culture of the whole company</i>. Less emphasis on rigid hierarchy, more multi-role collaborative teams, valuing <b>skills and competencies over job titles</b>, faster decisions, and mandatory two-way dialogue with customers via social media — laying the foundation for <b>21st-century digital firms</b> (which Chí Kiên will examine in Part 4).</p>
+  </aside>
+</section>
+
+<!-- SLIDE 08 · 1.4 The Domino Effect -->
+<section class="slide" data-sec="1" data-secname="01 · What’s New in MIS?" data-short="Domino Effect" data-title="Five Major Changes: The Domino Effect" data-who="Mike" data-code="1.4">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>01 · Synthesis</span><span class="sep">/</span><span class="who">Mike → Kin</span></div>
+      <h2 class="title">The <span class="hl">Domino Effect</span> of Transformation</h2>
+      <p class="lead">The five changes aren’t isolated headlines — each triggers the next toward the 21st-century digital firm.</p>
+    </div>
+
+    <div class="s08-wrap">
+      <!-- Diagram #4: Kinetic Domino Chain -->
+      <div class="panel hot tb rv" style="--d:1;padding:calc(var(--u)*1.4) calc(var(--u)*2.0)">
+        <div class="label c" style="margin-bottom:calc(var(--u)*.6)"><span class="dot"></span>Diagram 04 · 5-Stage Domino Cascade</div>
+        <svg class="viz" viewBox="0 0 1160 220" aria-label="Domino cascade from IT Innovations through New Business Models, E-commerce Expansion, Management Changes, and Flatter Agile Firms to the 21st-Century Digital Firm">
+          <defs>
+            <linearGradient id="domGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#00F0FF"/>
+              <stop offset="65%" stop-color="#7DF7FF"/>
+              <stop offset="100%" stop-color="#00FF6A"/>
+            </linearGradient>
+            <marker id="arDom" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 z" fill="#00F0FF"/>
+            </marker>
+            <marker id="arDomAm" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 z" fill="#FFB300"/>
+            </marker>
+            <marker id="arDomGr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 z" fill="#00FF6A"/>
+            </marker>
+          </defs>
+          <!-- Baseline track -->
+          <line x1="20" y1="194" x2="1140" y2="194" stroke="#252930" stroke-width="2"/>
+          <!-- Domino 1 (leaning right) -->
+          <g transform="translate(88,186) rotate(24)">
+            <rect x="-22" y="-128" width="44" height="128" rx="4" fill="#0D161C" stroke="#00F0FF" stroke-width="2.2"/>
+            <text x="0" y="-92" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">01</text>
+            <circle cx="0" cy="-64" r="4" fill="#00F0FF"/>
+            <line x1="-12" y1="-44" x2="12" y2="-44" stroke="#1E3540"/>
+            <circle cx="0" cy="-24" r="4" fill="#7DF7FF"/>
+          </g>
+          <path d="M168,108 Q194,90 218,102" fill="none" stroke="#00F0FF" stroke-width="1.8" class="flowline" marker-end="url(#arDom)"/>
+          <!-- Domino 2 -->
+          <g transform="translate(262,186) rotate(20)">
+            <rect x="-22" y="-128" width="44" height="128" rx="4" fill="#0D161C" stroke="#00F0FF" stroke-width="2.2"/>
+            <text x="0" y="-92" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">02</text>
+            <circle cx="-7" cy="-64" r="3.5" fill="#00F0FF"/><circle cx="7" cy="-64" r="3.5" fill="#00F0FF"/>
+            <line x1="-12" y1="-44" x2="12" y2="-44" stroke="#1E3540"/>
+            <circle cx="0" cy="-24" r="4" fill="#7DF7FF"/>
+          </g>
+          <path d="M342,108 Q368,90 392,102" fill="none" stroke="#00F0FF" stroke-width="1.8" class="flowline" marker-end="url(#arDom)"/>
+          <!-- Domino 3 -->
+          <g transform="translate(436,186) rotate(16)">
+            <rect x="-22" y="-128" width="44" height="128" rx="4" fill="#0D161C" stroke="#7DF7FF" stroke-width="2.2"/>
+            <text x="0" y="-92" text-anchor="middle" fill="#7DF7FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">03</text>
+            <circle cx="0" cy="-64" r="3.5" fill="#7DF7FF"/>
+            <circle cx="-8" cy="-28" r="3" fill="#7DF7FF"/><circle cx="8" cy="-18" r="3" fill="#7DF7FF"/>
+            <line x1="-12" y1="-44" x2="12" y2="-44" stroke="#1E3540"/>
+          </g>
+          <path d="M512,108 Q538,90 562,102" fill="none" stroke="#00F0FF" stroke-width="1.8" class="flowline" marker-end="url(#arDom)"/>
+          <!-- Domino 4 -->
+          <g transform="translate(604,186) rotate(12)">
+            <rect x="-22" y="-128" width="44" height="128" rx="4" fill="#14130D" stroke="#FFB300" stroke-width="2.2"/>
+            <text x="0" y="-92" text-anchor="middle" fill="#FFB300" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">04</text>
+            <circle cx="-8" cy="-64" r="3.2" fill="#FFB300"/><circle cx="8" cy="-64" r="3.2" fill="#FFB300"/>
+            <line x1="-12" y1="-44" x2="12" y2="-44" stroke="#3B3318"/>
+            <circle cx="-8" cy="-24" r="3.2" fill="#FFB300"/><circle cx="8" cy="-24" r="3.2" fill="#FFB300"/>
+          </g>
+          <path d="M674,108 Q700,90 724,102" fill="none" stroke="#FFB300" stroke-width="1.8" class="flowline" marker-end="url(#arDomAm)"/>
+          <!-- Domino 5 -->
+          <g transform="translate(766,186) rotate(7)">
+            <rect x="-22" y="-128" width="44" height="128" rx="4" fill="#0C1713" stroke="#00FF6A" stroke-width="2.2"/>
+            <text x="0" y="-92" text-anchor="middle" fill="#00FF6A" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">05</text>
+            <circle cx="-8" cy="-68" r="3" fill="#00FF6A"/><circle cx="8" cy="-68" r="3" fill="#00FF6A"/><circle cx="0" cy="-55" r="3" fill="#00FF6A"/>
+            <line x1="-12" y1="-42" x2="12" y2="-42" stroke="#183D2D"/>
+            <circle cx="-8" cy="-24" r="3" fill="#00FF6A"/><circle cx="8" cy="-24" r="3" fill="#00FF6A"/>
+          </g>
+          <!-- Arrow to Destination -->
+          <line x1="818" y1="120" x2="882" y2="120" stroke="#00FF6A" stroke-width="3" marker-end="url(#arDomGr)"/>
+          <!-- Destination: 21st-Century Digital Firm -->
+          <rect x="894" y="42" width="248" height="144" fill="rgba(0,255,106,0.09)" stroke="#00FF6A" stroke-width="2.4"/>
+          <text x="1018" y="80" text-anchor="middle" fill="#00FF6A" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2">OUTCOME</text>
+          <text x="1018" y="114" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">21ST-CENTURY</text>
+          <text x="1018" y="142" text-anchor="middle" fill="#00FF6A" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">DIGITAL FIRM</text>
+          <text x="1018" y="168" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="13">Agile · Connected · Data-Driven</text>
+        </svg>
+      </div>
+
+      <div class="domino-cards rv" style="--d:2">
+        <div class="panel tight">
+          <span class="mono c-cyan xs">01 · EXTERNAL</span>
+          <div class="h4" style="margin:.35em 0">IT Innovations</div>
+          <span class="xs">Cloud, mobile, Big Data, IoT, ML &amp; social</span>
+        </div>
+        <div class="panel tight">
+          <span class="mono c-cyan xs">02 · EXTERNAL</span>
+          <div class="h4" style="margin:.35em 0">New Business Models</div>
+          <span class="xs">Netflix, iTunes &amp; digital disruption</span>
+        </div>
+        <div class="panel tight">
+          <span class="mono c-ct xs">03 · EXTERNAL</span>
+          <div class="h4" style="margin:.35em 0">E-Commerce Expansion</div>
+          <span class="xs">Services &amp; mobile commerce surge</span>
+        </div>
+        <div class="panel tight">
+          <span class="mono c-amber xs">04 · INTERNAL</span>
+          <div class="h4" style="margin:.35em 0">Management Changes</div>
+          <span class="xs">Mobile leaders &amp; real-time insight</span>
+        </div>
+        <div class="panel tight">
+          <span class="mono c-green xs">05 · INTERNAL</span>
+          <div class="h4" style="margin:.35em 0">Flatter, Agile Firms</div>
+          <span class="xs">Collaborative teams &amp; customer dialogue</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch rv" style="--d:3">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Key Takeaway</span>
+        <span>Technology lights the spark — real value only emerges when <strong>Management</strong> and <strong>Business Processes</strong> evolve with it.</span>
+      </div>
+      <span class="next-tag">Next: Kin · iPhone Test →</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Let’s put all five changes together. Think of them as a <b>domino effect</b>.</p>
+    <p>New technologies create new possibilities (01). Those possibilities spark new business models (02) and expand e-commerce into digital services and mobile (03). Next, managers must change how they work and decide (04). Finally, the entire organization becomes flatter, more agile, and better adapted to change (05) — forming the <b>21st-century digital firm</b>.</p>
+    <p>Key takeaway: <b>Technology lights the spark, but real business value comes when the entire organization evolves with it.</b></p>
+    <p class="tr">Transition to Part 2 (Kin): “Shift #4 tells us ‘management is going mobile.’ Sounds exciting — but let’s pressure-test that claim. Kin, can you actually run a company with your iPhone?”</p>
+  </aside>
+</section>
+
+<!-- SLIDE 09 · 2.1 Interactive Question & Mobile Movement -->
+<section class="slide" data-sec="2" data-secname="02 · The iPhone Test" data-short="Class Poll" data-title="Can You Run the Company with Your iPhone?" data-who="Kin" data-code="2.1">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>02 · Can You Run the Company with Your iPhone?</span><span class="sep">/</span><span class="who">Kin</span></div>
+      <h2 class="title">Live Poll &amp; <span class="hl">The Mobile Movement</span></h2>
+    </div>
+
+    <div class="s09-grid">
+      <!-- Interactive 30-second Class Poll -->
+      <div class="panel hot tb poll-card rv" style="--d:1">
+        <div>
+          <span class="tag am" style="margin-bottom:calc(var(--u)*1.2)">Class Poll · 30 Seconds · Show of Hands</span>
+          <h3 class="h3" style="font-size:max(19px,calc(var(--u)*3.1));line-height:1.18">
+            “If you lost your laptop for a week — <span class="c-cyan">only your phone left</span> — would your team or company survive?”
+          </h3>
+        </div>
+
+        <div class="poll-timer-row">
+          <div class="timer-ring" aria-live="polite">
+            <svg viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="44" fill="none" stroke="#1E242D" stroke-width="6"/>
+              <circle id="pollArc" cx="50" cy="50" r="44" fill="none" stroke="#00F0FF" stroke-width="6" stroke-dasharray="276.46" stroke-dashoffset="0" stroke-linecap="round"/>
+            </svg>
+            <div class="t-val" id="pollVal">30</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:calc(var(--u)*.9)">
+            <div class="small" id="pollStatus">Press start for a 30-second hands-up poll.</div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button type="button" class="sbtn" id="pollBtn">Start 30s Poll</button>
+              <button type="button" class="sbtn ghost" id="pollReset">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="small" style="border-top:1px solid var(--line);padding-top:calc(var(--u)*1.1)">
+          <strong class="c-ct">Mobile Gateway:</strong> Pocket-sized networked computers connecting directly to printers, projectors, and enterprise systems — putting field staff seconds away from HQ.
+        </div>
+      </div>
+
+      <!-- Right: iPad photo + 8 Enterprise Apps -->
+      <div style="display:grid;grid-template-rows:minmax(0,.95fr) auto;gap:calc(var(--u)*1.4);min-height:0">
+        <div class="ph tb rv" style="--d:2">
+          <img src="{{IMG:ipad}}" alt="Apple iPad tablets displaying enterprise mobile apps">
+          <div class="scan"></div>
+          <div class="badge"><span class="tag cy">Pocket Enterprise Gateway</span></div>
+          <div class="cap"><b>MOBILE WORKFORCE</b>{{CREDIT:ipad}}</div>
+        </div>
+
+        <div class="panel tight rv" style="--d:3;gap:calc(var(--u)*.85)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="label c"><span class="dot"></span>Enterprise Apps Ecosystem (8 Key Tools)</span>
+            <span class="mono xs">iOS · Android</span>
+          </div>
+          <div class="apps-grid">
+            <div class="app-tile"><span class="app-ico">SF</span><span class="small c-pure">Salesforce</span></div>
+            <div class="app-tile"><span class="app-ico">WX</span><span class="small c-pure">Cisco WebEx Meetings</span></div>
+            <div class="app-tile"><span class="app-ico">SAP</span><span class="small c-pure">SAP Business One</span></div>
+            <div class="app-tile"><span class="app-ico">iW</span><span class="small c-pure">iWork</span></div>
+            <div class="app-tile"><span class="app-ico">EV</span><span class="small c-pure">Evernote</span></div>
+            <div class="app-tile"><span class="app-ico">PDF</span><span class="small c-pure">Adobe Acrobat Reader</span></div>
+            <div class="app-tile"><span class="app-ico">BI</span><span class="small c-pure">Oracle BI Mobile</span></div>
+            <div class="app-tile"><span class="app-ico">DB</span><span class="small c-pure">Dropbox</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="cue">[Do NOT reveal the answer “perhaps not entirely” on this slide! Wait 5–10 seconds for hands after clicking Start 30s Poll.]</p>
+    <p>Before I answer that question, let me ask everyone for a quick show of hands: <b>if you lost your laptop tomorrow for an entire week — leaving only your phone — would your team or your company survive?</b></p>
+    <p>That’s the heart of the mobile movement. Today’s smartphones and tablets act as pocket-sized networked gateways connecting to printers, projectors, and internal corporate systems. Over high-speed Wi-Fi, a field salesperson is only seconds away from headquarters.</p>
+    <p>Backed by enterprise apps like Salesforce, Cisco WebEx Meetings, SAP Business One, iWork, Evernote, Adobe Acrobat Reader, Oracle BI Mobile, and Dropbox, mobile devices look remarkably capable. Let’s test them inside three real corporations.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 10 · 2.2 Real-World Mobile Cases -->
+<section class="slide" data-sec="2" data-secname="02 · The iPhone Test" data-short="Mobile Cases" data-title="Real-World Enterprise Mobile Cases" data-who="Kin" data-code="2.2">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>02 · Mobile in Action</span><span class="sep">/</span><span class="who">Kin</span></div>
+      <h2 class="title">Three <span class="hl">Real-World Enterprise</span> Deployments</h2>
+      <p class="lead">From railway track safety to airport turnarounds and retail shifts — mobile puts enterprise workflows in the field.</p>
+    </div>
+
+    <div class="cases-3">
+      <!-- Case 1: Network Rail -->
+      <div class="panel tb case-card rv" style="--d:1">
+        <div class="ph case-media">
+          <img src="{{IMG:rail}}" alt="Network Rail train on UK tracks">
+          <div class="badge"><span class="tag cy">Field &amp; Safety</span></div>
+          <div class="cap"><b>NETWORK RAIL (UK)</b>{{CREDIT:rail}}</div>
+        </div>
+        <div class="case-kpis">
+          <span class="tag dm">20,000 mi track</span>
+          <span class="tag cy">22,000 iPhones / iPads</span>
+        </div>
+        <div class="case-apps">
+          <div class="case-app-item">
+            <div class="h4">Close Call</div>
+            <p class="xs">Hazard photo + GPS → usually scheduled within <strong>24 hrs</strong>.</p>
+          </div>
+          <div class="case-app-item">
+            <div class="h4">MyWork</div>
+            <p class="xs"><strong>&gt;14,000</strong> staff · <strong>&gt;500,000</strong> repair orders handled.</p>
+          </div>
+          <div class="case-app-item">
+            <div class="h4">Sentinel</div>
+            <p class="xs">On-site ID scan to verify worker qualifications.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case 2: British Airways -->
+      <div class="panel tb am case-card rv" style="--d:2">
+        <div class="ph case-media">
+          <img src="{{IMG:ba}}" alt="British Airways Boeing 777-236ER aircraft">
+          <div class="badge"><span class="tag am">Customer &amp; Real-Time Ops</span></div>
+          <div class="cap"><b>BRITISH AIRWAYS</b>{{CREDIT:ba}}</div>
+        </div>
+        <div class="case-kpis">
+          <span class="tag dm">&gt;200 airports</span>
+          <span class="tag am">&gt;17,000 iPads</span>
+          <span class="tag dm">&gt;40 custom apps</span>
+        </div>
+        <div class="case-apps">
+          <div class="case-app-item am">
+            <div class="h4">FlightReact &amp; Passenger Tools</div>
+            <p class="xs">Rebook/reticket in <strong>4 min</strong> · <em>iBanner, iTranslate, iBeacon</em>.</p>
+          </div>
+          <div class="case-app-item am">
+            <div class="h4">iLoad Direct</div>
+            <p class="xs">Live cargo/weight link (<strong>TRM ↔ CLC ↔ Pilots</strong>) for fuel &amp; takeoff prep. Heathrow: <strong>&gt;70 aircraft</strong>, <strong>~30 crew/turnaround</strong>.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case 3: Starbucks & Old Navy -->
+      <div class="panel tb gr case-card rv" style="--d:3">
+        <div class="case-media" style="border:1px solid var(--line-b);background:#070B0A;padding:calc(var(--u)*1.2);display:flex;flex-direction:column;justify-content:space-between">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="tag gr">Frontline Scheduling</span>
+            <span class="mono xs c-green">APP: SHYFT</span>
+          </div>
+          <div style="display:grid;gap:calc(var(--u)*.65)">
+            <div class="tl-row" style="grid-template-columns:auto 1fr auto;padding:calc(var(--u)*.6) calc(var(--u)*.9)">
+              <span class="mono xs c-green">MON</span>
+              <span class="xs c-pure">08:00–14:00 · Shift Swap</span>
+              <span class="mono xs c-green">✓ OK</span>
+            </div>
+            <div class="tl-row" style="grid-template-columns:auto 1fr auto;padding:calc(var(--u)*.6) calc(var(--u)*.9)">
+              <span class="mono xs c-amber">WED</span>
+              <span class="xs c-pure">Schedule Update Alert</span>
+              <span class="mono xs c-amber">SYNC</span>
+            </div>
+            <div class="tl-row" style="grid-template-columns:auto 1fr auto;padding:calc(var(--u)*.6) calc(var(--u)*.9)">
+              <span class="mono xs c-cyan">FRI</span>
+              <span class="xs c-pure">Labor-Violation Report</span>
+              <span class="mono xs c-ct">LOG</span>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:calc(var(--u)*1.0)">
+          <div class="case-kpis">
+            <span class="tag gr">Starbucks</span>
+            <span class="tag gr">Old Navy</span>
+          </div>
+          <div class="case-apps">
+            <div class="case-app-item gr">
+              <div class="h4">Shyft Platform</div>
+              <p class="xs">Empowers rank-and-file frontline staff to swap shifts, check schedules, and report labor violations directly from their phones.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Let’s look at three real-world corporate deployments — just like PCL Construction at the start, each pairs mobile hardware with redesigned workflows.</p>
+    <p><b>First, Network Rail (UK)</b> manages 20,000 miles of track using 22,000 iPhones and iPads. <i>Close Call</i> lets workers photograph hazards with GPS coordinates so fixes are usually scheduled within 24 hours. <i>MyWork</i> equips over 14,000 staff and has processed over 500,000 repair orders. <i>Sentinel</i> scans worker IDs on site to verify qualifications instantly.</p>
+    <p><b>Second, British Airways</b> runs across more than 200 airports with over 17,000 iPads and 40+ custom apps. <i>FlightReact</i> lets agents rebook and reticket disrupted flights in just 4 minutes, alongside iBanner, iTranslate, and iBeacon. Behind the scenes, <i>iLoad Direct</i> links real-time cargo and weight data between turnaround managers (TRM), central load control (CLC), and pilots — critical at Heathrow, where over 70 aircraft operate with ~30 crew per turnaround (and up to 5 aircraft turning around at once).</p>
+    <p><b>Third, Starbucks &amp; Old Navy</b> use <i>Shyft</i> to give rank-and-file workers self-service shift swaps, schedule updates, and labor-violation reporting from their phones.</p>
+    <p class="bk">Optional quick discussion question from the textbook (if time permits): “What makes a business benefit most from mobile tools?”</p>
+  </aside>
+</section>
+
+<!-- SLIDE 11 · 2.3 Perks vs Drawbacks -->
+<section class="slide" data-sec="2" data-secname="02 · The iPhone Test" data-short="Perks vs Drawbacks" data-title="Mobile Enterprise: Perks vs. Drawbacks" data-who="Kin" data-code="2.3">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>02 · Trade-Off Analysis</span><span class="sep">/</span><span class="who">Kin</span></div>
+      <h2 class="title">Mobile Enterprise: <span class="c-green">Perks</span> <span class="soft">vs.</span> <span class="c-red">Drawbacks</span></h2>
+      <p class="lead">Every mobile gain comes paired with UX, platform fragmentation, and security costs.</p>
+    </div>
+
+    <div class="vs-2">
+      <!-- Perks -->
+      <div class="panel gr-hot tb gr vs-col rv" style="--d:1">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label gr"><span class="dot"></span>Perks · Strategic Upside</span>
+          <span class="tag gr">+ Agility</span>
+        </div>
+        <div class="vs-rows">
+          <div class="vs-item perk">
+            <h4 class="h4">PC-Level Functionality</h4>
+            <p class="small">Web, email, instant messaging, BI, and ERP workflows delivered right through mobile apps on the go.</p>
+          </div>
+          <div class="vs-item perk">
+            <h4 class="h4">Real-Time Field &amp; ERP Approvals</h4>
+            <p class="small"><strong>Great-West Financial:</strong> <em>Dolphin Mobile Approvals</em> on SAP ERP — instant pop-up accounts payable approvals anywhere.</p>
+          </div>
+          <div class="vs-item perk">
+            <h4 class="h4">BYOD Flexibility &amp; Productivity</h4>
+            <p class="small"><strong>Swiss Re:</strong> integrated <strong>4,500</strong> employee devices. <strong>SAP:</strong> attracts younger talent and supports work anywhere.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drawbacks -->
+      <div class="panel rd-hot tb rd vs-col rv" style="--d:2">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label rd"><span class="dot"></span>Drawbacks · Hidden Friction</span>
+          <span class="tag rd">− Risk &amp; Cost</span>
+        </div>
+        <div class="vs-rows">
+          <div class="vs-item draw">
+            <h4 class="h4">Small Screen &amp; UX Constraints</h4>
+            <p class="small">Workflows must be redesigned, not shrunk — <strong>Great-West Financial</strong> embedded approval codes directly instead of separate PDFs.</p>
+          </div>
+          <div class="vs-item draw">
+            <h4 class="h4">Platform Fragmentation &amp; Cost</h4>
+            <p class="small">Supporting iOS &amp; Android (<strong>~25,000</strong> Android models cited in 16e) doubles workload — <strong>UPS</strong> built Objective-C vs. Java separately.</p>
+          </div>
+          <div class="vs-item draw">
+            <h4 class="h4">Security, Control Loss &amp; Distraction</h4>
+            <p class="small">Malware, loss &amp; personal apps require <strong>MDM/EMM</strong> (<em>MobileIron</em>), <strong>DLP</strong>, encryption, and strict mobile governance policies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch am rv" style="--d:3">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Edition Note</span>
+        <span>Laudon &amp; Laudon (16e) also mentions Windows Phone in its fragmentation count; today’s enterprise focus centers on <strong>iOS &amp; Android</strong>.</span>
+      </div>
+      <span class="next-tag">BYOD = Bring Your Own Device</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Of course, mobile isn’t all upside. Notice how each perk pairs directly with an operational challenge.</p>
+    <p>On the <b>perks</b> side: phones deliver near PC-level functionality (web, email, IM, BI, ERP workflows). At <b>Great-West Financial</b>, managers approve accounts payable invoices from pop-up notifications via <i>Dolphin Mobile Approvals</i> on SAP ERP. And through <b>BYOD</b> (Bring Your Own Device), <b>Swiss Re</b> integrated 4,500 employee-owned devices, while <b>SAP</b> found BYOD helps attract younger talent.</p>
+    <p>On the <b>drawbacks</b> side: small screens force real UX redesign — Great-West Financial had to embed approval codes instead of using separate PDF attachments. Platform fragmentation doubles developer effort: <b>UPS</b> built separate Objective-C (iOS) and Java (Android) versions across an ecosystem with ~25,000 Android models cited in the 16th edition. Finally, BYOD weakens IT control, raising risks of malware, data loss, and personal-app distraction — requiring real investment in MDM/EMM tools like <b>MobileIron</b>, DLP, encryption, and strict policies.</p>
+    <p class="bk">Historical note: The 16th edition textbook still lists Windows Phone among mobile platforms; in contemporary enterprise deployments, the focus is overwhelmingly iOS and Android.</p>
+  </aside>
+</section>

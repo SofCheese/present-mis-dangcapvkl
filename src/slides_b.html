@@ -1,0 +1,905 @@
+<!-- ════════════════════════════════════════════════════════════════
+     SLIDES 12–22 · Iceberg, Verdict, Part 3 (Global), Part 4 (Digital), Conclusion
+     ════════════════════════════════════════════════════════════════ -->
+
+<!-- SLIDE 12 · 2.4 Iceberg Architecture -->
+<section class="slide" data-sec="2" data-secname="02 · The iPhone Test" data-short="Iceberg Arch" data-title="What’s Behind the Phone? Iceberg Architecture" data-who="Kin" data-code="2.4">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>02 · Architecture</span><span class="sep">/</span><span class="who">Kin</span></div>
+      <h2 class="title">What’s Behind the Phone? <span class="hl">The Iceberg</span></h2>
+      <p class="lead">The smartphone screen is only the tip above the waterline — massive back-end systems do the heavy lifting.</p>
+    </div>
+
+    <div class="s12-grid">
+      <!-- Diagram #5: Enterprise Iceberg SVG -->
+      <div class="panel hot tb rv" style="--d:1;padding:calc(var(--u)*1.2)">
+        <div class="label c" style="margin-bottom:calc(var(--u)*.5);padding-left:6px"><span class="dot"></span>Diagram 05 · Front-End Tip vs. Back-End Infrastructure</div>
+        <svg class="viz" viewBox="0 0 820 430" aria-label="Iceberg diagram showing iPhone and iPad above the waterline, and TPS, MIS/DSS, ESS, ERP, standardized data, intranets and cloud below">
+          <defs>
+            <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#04222D" stop-opacity=".85"/>
+              <stop offset="100%" stop-color="#05080C" stop-opacity=".98"/>
+            </linearGradient>
+            <linearGradient id="iceTop" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#B8FCFF"/>
+              <stop offset="100%" stop-color="#00F0FF"/>
+            </linearGradient>
+            <linearGradient id="iceSub" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#00C4D4" stop-opacity=".28"/>
+              <stop offset="100%" stop-color="#005B6B" stop-opacity=".14"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Sky zone -->
+          <rect x="0" y="0" width="820" height="128" fill="#0B0F14"/>
+          <!-- Water zone -->
+          <rect x="0" y="128" width="820" height="302" fill="url(#waterGrad)"/>
+          <!-- Waterline -->
+          <line x1="0" y1="128" x2="820" y2="128" stroke="#00F0FF" stroke-width="2" stroke-dasharray="10 6"/>
+          <text x="16" y="119" fill="#00F0FF" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2">ABOVE WATERLINE · FRONT-END</text>
+          <text x="16" y="146" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2">BELOW WATERLINE · BACK-END INFRASTRUCTURE</text>
+
+          <!-- Iceberg Top (Tip) -->
+          <polygon points="306,128 368,46 430,20 492,46 552,128" fill="url(#iceTop)" fill-opacity=".24" stroke="#00F0FF" stroke-width="2"/>
+          <text x="429" y="85" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">iPhone / iPad</text>
+          <text x="429" y="109" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="12.5">Capture · Approve · Coordinate</text>
+
+          <!-- Iceberg Submerged Mass -->
+          <polygon points="340,128 518,128 656,216 742,356 640,406 206,406 106,348 184,218" fill="url(#iceSub)" stroke="#00C4D4" stroke-width="1.5"/>
+
+          <!-- Vertical Management Levels (Left/Top submerged) -->
+          <text x="428" y="176" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="2">VERTICAL · LINKING MANAGEMENT LEVELS</text>
+          <rect x="276" y="188" width="304" height="44" fill="#0C171E" stroke="#00F0FF" stroke-width="1.5"/>
+          <text x="428" y="208" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">ESS · Senior Executives</text>
+          <text x="428" y="224" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="12">KPI dashboards &amp; long-term strategy</text>
+
+          <line x1="428" y1="246" x2="428" y2="233" stroke="#7DF7FF" stroke-width="1.8"/>
+          <rect x="234" y="246" width="388" height="44" fill="#0C171E" stroke="#7DF7FF" stroke-width="1.4"/>
+          <text x="428" y="266" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">MIS / DSS · Middle Managers</text>
+          <text x="428" y="282" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="12">Routine reports &amp; decision analysis</text>
+
+          <line x1="428" y1="304" x2="428" y2="291" stroke="#7DF7FF" stroke-width="1.8"/>
+          <rect x="190" y="304" width="476" height="44" fill="#0C171E" stroke="#3B8296" stroke-width="1.4"/>
+          <text x="428" y="324" text-anchor="middle" fill="#7DF7FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">TPS · Operational Level</text>
+          <text x="428" y="340" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="12">Daily routine transactions (payroll, orders, receipts)</text>
+
+          <!-- Horizontal Foundation Bar -->
+          <rect x="138" y="360" width="580" height="40" fill="rgba(255,179,0,0.12)" stroke="#FFB300" stroke-width="1.6"/>
+          <text x="428" y="384" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11.8" font-weight="600" letter-spacing="1.1">ERP CENTRAL DB  ·  STANDARDIZED DATA  ·  INTRANETS &amp; CLOUD</text>
+        </svg>
+      </div>
+
+      <!-- Right explanation stack -->
+      <div style="display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:calc(var(--u)*1.4);min-height:0">
+        <div class="panel rv" style="--d:2;justify-content:center;gap:calc(var(--u)*.9)">
+          <span class="label c"><span class="dot"></span>Vertical Integration</span>
+          <h3 class="h3">Linking Management Levels</h3>
+          <ul class="ticks small">
+            <li><strong>TPS</strong> records daily transactions cleanly.</li>
+            <li><strong>MIS / DSS</strong> turns raw records into routine reports &amp; analytical insights.</li>
+            <li><strong>ESS</strong> feeds KPI dashboards for executive strategy.</li>
+          </ul>
+        </div>
+        <div class="panel am-hot tb am rv" style="--d:3;justify-content:center;gap:calc(var(--u)*.9)">
+          <span class="label am"><span class="dot"></span>Horizontal Integration</span>
+          <h3 class="h3">Linking Branches ↔ HQ</h3>
+          <ul class="ticks am small">
+            <li><strong>ERP:</strong> Single central database uniting functions.</li>
+            <li><strong>Standardized Data:</strong> Uniform metrics across every unit.</li>
+            <li><strong>Intranets &amp; Cloud:</strong> On-demand global access &amp; role-based security.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Think of an iPhone like the <b>tip of an iceberg</b>. What you tap on the screen is only the front-end interface: capturing data, approving fast, and coordinating on the move.</p>
+    <p>Below the waterline sits the entire back-end infrastructure keeping the enterprise together. <b>Vertically</b>, systems link levels of management: <b>TPS</b> records daily transactions, <b>MIS and DSS</b> deliver routine reports and decision analysis for middle managers, and <b>ESS</b> gives senior executives KPI dashboards and strategic views.</p>
+    <p><b>Horizontally</b>, <b>ERP</b> provides one central database connecting branches and HQ using <b>standardized data</b> (uniform metrics across every unit), while intranets and cloud platforms deliver secure, role-based global access.</p>
+    <p class="bk">Backup Q&amp;A examples (not crammed onto the slide): If asked about standardized data or global cloud, cite <b>Alcoa</b> (Oracle enterprise software reduced accounts payable processing by 89% and cut global costs by nearly 20%) and <b>Oracle HCM Cloud</b> (role-based global access).</p>
+  </aside>
+</section>
+
+<!-- SLIDE 13 · 2.5 The Verdict -->
+<section class="slide" data-sec="2" data-secname="02 · The iPhone Test" data-short="The Verdict" data-title="Verdict: Perhaps Not Entirely" data-who="Kin" data-code="2.5">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>02 · Conclusion</span><span class="sep">/</span><span class="who">Kin → Thành</span></div>
+      <h2 class="title">So, Can You Run the Company with Your iPhone?</h2>
+    </div>
+
+    <div class="s13-grid">
+      <div class="panel hot tb verdict-hero rv" style="--d:1">
+        <div class="label am" style="justify-content:center;margin-bottom:calc(var(--u)*1.0)"><span class="dot"></span>The Honest Verdict</div>
+        <div class="verdict-quote">“Perhaps not entirely.”</div>
+        <p class="lead" style="margin:calc(var(--u)*1.1) auto 0;text-align:center">
+          Mobile devices excel as the <strong>front-end gateway</strong> — not as a standalone replacement for the enterprise foundation underneath.
+        </p>
+      </div>
+
+      <div class="verdict-pillars rv" style="--d:2">
+        <div class="panel tight" style="gap:calc(var(--u)*.5)">
+          <span class="mono c-cyan xs">REQUIREMENT 01</span>
+          <h4 class="h4">Back-End IS</h4>
+          <p class="small">TPS, MIS/DSS, ESS, ERP databases, and cloud infrastructure carry the enterprise truth.</p>
+        </div>
+        <div class="panel tight" style="gap:calc(var(--u)*.5)">
+          <span class="mono c-amber xs">REQUIREMENT 02</span>
+          <h4 class="h4">Security &amp; Governance</h4>
+          <p class="small">MDM/EMM, DLP, encryption, and clear BYOD policies protect corporate assets.</p>
+        </div>
+        <div class="panel tight" style="gap:calc(var(--u)*.5)">
+          <span class="mono c-green xs">REQUIREMENT 03</span>
+          <h4 class="h4">Redesigned UX</h4>
+          <p class="small">Small screens require rethinking workflows — not shrinking desktop PDFs.</p>
+        </div>
+        <div class="panel tight" style="gap:calc(var(--u)*.5)">
+          <span class="mono c-ct xs">REQUIREMENT 04</span>
+          <h4 class="h4">Human Judgment</h4>
+          <p class="small">Leadership, ethics, and complex trade-offs remain irreplaceably human.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch rv" style="--d:3">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Transition</span>
+        <span>“If one iPad can coordinate British Airways crews across 200 airports, what happens when the Internet links factories, talent, and customers worldwide?”</span>
+      </div>
+      <span class="next-tag">Next: Thành · Flattened World →</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>So back to our opening question for Part 2: can you run an entire company with your iPhone? The honest answer is: <b>“Perhaps not entirely.”</b></p>
+    <p>Smartphones and tablets are brilliant front-end gateways, but they cannot replace back-end IS infrastructure, security and governance, redesigned user experiences, or human judgment.</p>
+    <p class="tr">Transition to Part 3 (Thành — nickname Kinkukin in team draft): “If one iPad can coordinate British Airways ground crews across 200 airports, what happens when the Internet links factories, talent, and customers across the entire planet? Thành will take us to a flattened world.”</p>
+  </aside>
+</section>
+
+<!-- SLIDE 14 · 3.1 From Round World to Flattened World -->
+<section class="slide" data-sec="3" data-secname="03 · A Flattened World" data-short="Flattened World" data-title="From a Round World to a Flattened World" data-who="Thành" data-code="3.1">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>03 · Globalization</span><span class="sep">/</span><span class="who">Thành</span></div>
+      <h2 class="title">From a <span class="soft">“Round”</span> World to a <span class="hl">“Flattened”</span> World</h2>
+      <p class="lead">“Flat” doesn’t mean geographically flat — it means level playing fields for global competition and coordination.</p>
+    </div>
+
+    <div class="s14-grid">
+      <div class="s14-top">
+        <div class="panel era-card rv" style="--d:1">
+          <div class="ph">
+            <img src="{{IMG:globe}}" alt="Martin Behaim's 1492 Erdapfel globe">
+            <div class="cap">{{CREDIT:globe}}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;justify-content:center;gap:calc(var(--u)*.7)">
+            <span class="tag dm" style="width:fit-content">1492 · Columbus</span>
+            <h3 class="h3">“The World Is Round”</h3>
+            <p class="small">Connected previously isolated peoples and markets through physical sea trade.</p>
+          </div>
+        </div>
+
+        <div style="display:grid;place-items:center;color:var(--cyan)">
+          <svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12h30M23 4l8 8-8 8"/></svg>
+        </div>
+
+        <div class="panel hot tb era-card rv" style="--d:2">
+          <div class="ph portrait">
+            <img src="{{IMG:friedman}}" alt="Thomas L. Friedman">
+            <div class="cap">{{CREDIT:friedman}}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;justify-content:center;gap:calc(var(--u)*.7)">
+            <span class="tag cy" style="width:fit-content">2005 · Thomas Friedman</span>
+            <h3 class="h3">“The World Is Flat”</h3>
+            <p class="small">Internet &amp; global comms erode historic economic and cultural advantages of developed nations.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2017 Global Interdependence Data Strip -->
+      <div class="rv" style="display:grid;grid-template-rows:auto minmax(0,1fr);gap:calc(var(--u)*.85);min-height:0;--d:3">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label c"><span class="dot"></span>Diagram 06A · Global Interdependence Snapshot</span>
+          <span class="tag am">2017 Textbook Data</span>
+        </div>
+        <div class="interdep-3">
+          <div>
+            <span class="label">Foreign Trade Share</span>
+            <div style="display:flex;align-items:baseline;gap:calc(var(--u)*1.8);flex-wrap:wrap;margin-top:.2em">
+              <div><span class="stat md c-cyan">~30%</span><div class="xs">of $20T U.S. economy</div></div>
+              <div><span class="stat md c-green">&gt;50%</span><div class="xs">in Europe &amp; Asia</div></div>
+            </div>
+          </div>
+          <div>
+            <span class="label">Foreign Revenue Share</span>
+            <div style="display:flex;align-items:baseline;gap:calc(var(--u)*2.0);margin-top:.2em">
+              <div><span class="stat md c-amber">80%</span><div class="xs">Intel overseas</div></div>
+              <div><span class="stat md c-pure">60%</span><div class="xs">Apple overseas</div></div>
+            </div>
+          </div>
+          <div>
+            <span class="label">Two-Way Supply Chain</span>
+            <svg viewBox="0 0 340 62" style="width:100%;height:calc(var(--u)*6.2);display:block" aria-label="Two-way U.S. and China supply chain">
+              <rect x="2" y="10" width="90" height="42" fill="#10151C" stroke="#00F0FF"/>
+              <text x="47" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">U.S.</text>
+              <line x1="94" y1="22" x2="244" y2="22" stroke="#00F0FF" stroke-width="2" class="flowline"/>
+              <text x="170" y="16" text-anchor="middle" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="10">~90% PCs use U.S. chips</text>
+              <line x1="244" y1="42" x2="94" y2="42" stroke="#FFB300" stroke-width="2" class="flowline"/>
+              <text x="170" y="56" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="10">80% U.S. toys made in CN</text>
+              <rect x="248" y="10" width="90" height="42" fill="#14130D" stroke="#FFB300"/>
+              <text x="293" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16">CHINA</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Thank you, Kin. In 1492, Columbus demonstrated that the world was round, connecting previously isolated peoples through trade. In 2005, Thomas Friedman popularized the idea of a <b>“flat world.”</b></p>
+    <p>Make sure we emphasize: “flat” does <b>not</b> mean geographically flat. It means the Internet and global communication reduced many historic advantages once held by developed countries — flattening the ability to compete and coordinate across borders.</p>
+    <p>The <b>2017 figures</b> illustrate this deep interdependence: foreign trade represented around <b>30% of the $20-trillion U.S. economy</b>, and <b>over 50% in Europe and Asia</b>. Intel earned <b>80%</b> of its revenue overseas; Apple earned <b>60%</b>. Meanwhile, roughly <b>90% of PCs manufactured in China</b> used U.S. chips (Intel/AMD), while <b>80% of toys sold in the U.S.</b> were made in China.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 15 · 3.2 Root Mechanism -->
+<section class="slide" data-sec="3" data-secname="03 · A Flattened World" data-short="Root Mechanism" data-title="How IS Enables Globalization" data-who="Thành" data-code="3.2">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>03 · Root Mechanism</span><span class="sep">/</span><span class="who">Thành</span></div>
+      <h2 class="title">The <span class="hl">Root Mechanism</span> Behind Globalization</h2>
+      <p class="lead">Why do tougher competition and massive opportunity happen at the exact same moment?</p>
+    </div>
+
+    <!-- Diagram #6B: Central Formula SVG -->
+    <div class="panel hot tb rv" style="--d:1;padding:calc(var(--u)*1.8)">
+      <div class="label c" style="margin-bottom:calc(var(--u)*.6)"><span class="dot"></span>Diagram 06B · Central Cost-Collapse Formula</div>
+      <svg class="viz" viewBox="0 0 1140 360" aria-label="Internet and IS slash cross-border communication and transaction costs, splitting into Challenges and Opportunities">
+        <defs>
+          <marker id="arC2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#00F0FF"/></marker>
+          <marker id="arR2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#FF3B4E"/></marker>
+          <marker id="arG2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#00FF6A"/></marker>
+        </defs>
+
+        <!-- Step 1: Engine -->
+        <rect x="24" y="114" width="232" height="132" fill="#0D141A" stroke="#00F0FF" stroke-width="2.2"/>
+        <text x="140" y="152" text-anchor="middle" fill="#00F0FF" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2">CATALYST</text>
+        <text x="140" y="186" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="27">INTERNET</text>
+        <text x="140" y="216" text-anchor="middle" fill="#7DF7FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="27">&amp; GLOBAL IS</text>
+
+        <line x1="256" y1="180" x2="322" y2="180" stroke="#00F0FF" stroke-width="2.5" marker-end="url(#arC2)"/>
+
+        <!-- Step 2: Cost Collapse -->
+        <rect x="332" y="88" width="320" height="184" fill="rgba(0,240,255,0.08)" stroke="#00F0FF" stroke-width="2.4"/>
+        <text x="492" y="124" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2">ROOT MECHANISM</text>
+        <text x="492" y="158" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">SLASHES CROSS-BORDER</text>
+        <text x="492" y="186" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">COMMUNICATION &amp;</text>
+        <text x="492" y="214" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">TRANSACTION COSTS</text>
+        <text x="492" y="248" text-anchor="middle" fill="#E8ECF0" font-family="JetBrains Mono,monospace" font-size="12">NEAR-INSTANT · NEAR-ZERO COST</text>
+
+        <!-- Dual Split Paths -->
+        <path d="M652,146 C710,146 720,90 778,90" fill="none" stroke="#FF3B4E" stroke-width="2.5" class="flowline" marker-end="url(#arR2)"/>
+        <path d="M652,214 C710,214 720,270 778,270" fill="none" stroke="#00FF6A" stroke-width="2.5" class="flowline" marker-end="url(#arG2)"/>
+
+        <!-- Output A: Challenges -->
+        <rect x="788" y="28" width="328" height="128" fill="rgba(255,59,78,0.08)" stroke="#FF3B4E" stroke-width="2"/>
+        <text x="814" y="60" fill="#FF3B4E" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2">FORCE A · CHALLENGES</text>
+        <text x="814" y="92" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">Wider Competition</text>
+        <text x="814" y="118" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="15">Borderless rivals, offshoring shifts,</text>
+        <text x="814" y="138" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="15">&amp; constant price pressure</text>
+
+        <!-- Mutual double-arrow -->
+        <line x1="952" y1="164" x2="952" y2="196" stroke="#A6AEBA" stroke-width="1.8" stroke-dasharray="3 3"/>
+        <text x="968" y="185" fill="#A6AEBA" font-family="JetBrains Mono,monospace" font-size="11">SIMULTANEOUS</text>
+
+        <!-- Output B: Opportunities -->
+        <rect x="788" y="204" width="328" height="128" fill="rgba(0,255,106,0.08)" stroke="#00FF6A" stroke-width="2"/>
+        <text x="814" y="236" fill="#00FF6A" font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2">FORCE B · OPPORTUNITIES</text>
+        <text x="814" y="268" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="24">Global Reach &amp; Scale</text>
+        <text x="814" y="294" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="15">24/7 markets, low-cost suppliers,</text>
+        <text x="814" y="314" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="15">&amp; scalable digital platforms</text>
+      </svg>
+    </div>
+
+    <div class="punch rv" style="--d:2">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Key Insight</span>
+        <span>One single economic mechanism — near-zero coordination cost — creates <strong>both</strong> sides of globalization simultaneously.</span>
+      </div>
+      <span class="next-tag">Next: Side-by-Side →</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Before comparing challenges and opportunities side by side, let’s understand the <b>root mechanism</b> driving both.</p>
+    <p>It’s remarkably simple: the <b>Internet and Information Systems</b> dramatically slash cross-border communication and transaction costs, making international coordination almost instant and nearly free.</p>
+    <p>Because anyone anywhere can now exchange data and coordinate seamlessly, two forces erupt simultaneously: <b>tougher borderless competition</b> on one side, and <b>unprecedented access to global markets, low-cost suppliers, and scalable platforms</b> on the other.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 16 · 3.3 Challenges vs Opportunities -->
+<section class="slide" data-sec="3" data-secname="03 · A Flattened World" data-short="Challenges vs Opps" data-title="Globalization: Challenges vs. Opportunities" data-who="Thành" data-code="3.3">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>03 · Dual Impact</span><span class="sep">/</span><span class="who">Thành</span></div>
+      <h2 class="title"><span class="c-red">Challenges</span> <span class="soft">vs.</span> <span class="c-green">Opportunities</span></h2>
+      <p class="lead">Globalization doesn’t eliminate work overall — it shifts <em>where</em> work happens and <em>which skills</em> win.</p>
+    </div>
+
+    <div class="s16-grid">
+      <!-- Challenges -->
+      <div class="panel rd-hot tb rd vs-col rv" style="--d:1">
+        <span class="label rd"><span class="dot"></span>Challenges · Borderless Pressure</span>
+        <div class="vs-rows">
+          <div class="vs-item draw">
+            <h4 class="h4">Borderless Competition</h4>
+            <p class="small">Firms &amp; workers worldwide compete for the same jobs, markets, resources &amp; ideas.</p>
+          </div>
+          <div class="vs-item draw">
+            <h4 class="h4">Offshoring &amp; U.S. Job Shift</h4>
+            <p class="small"><strong class="c-red">−7M</strong> manufacturing jobs (&lt;12% workforce) · <strong class="c-amber">~300K/yr</strong> tradable services (architecture, finance, call centers, consulting, engineering, radiology) — offset by <strong class="c-green">+33M</strong> new service jobs.</p>
+          </div>
+          <div class="vs-item draw">
+            <h4 class="h4">Price &amp; Product Pressure</h4>
+            <p class="small">Must continuously assess whether rivals abroad can produce comparable goods or services far more cheaply.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center visual anchor -->
+      <div class="s16-center rv" style="--d:2">
+        <div class="ph tb">
+          <img src="{{IMG:port}}" alt="Yangshan intermodal container port in Shanghai">
+          <div class="scan"></div>
+          <div class="badge"><span class="tag am">Global Logistics</span></div>
+          <div class="cap"><b>SHANGHAI PORT</b>{{CREDIT:port}}</div>
+        </div>
+        <div class="panel tight" style="gap:calc(var(--u)*.45)">
+          <span class="label am"><span class="dot"></span>Historical Baseline</span>
+          <p class="xs">U.S. job-shift figures reflect Laudon &amp; Laudon (16e) textbook data. Note net structural shift: manufacturing down, services up.</p>
+        </div>
+      </div>
+
+      <!-- Opportunities -->
+      <div class="panel gr-hot tb gr vs-col rv" style="--d:3">
+        <span class="label gr"><span class="dot"></span>Opportunities · Global Leverage</span>
+        <div class="vs-rows">
+          <div class="vs-item perk">
+            <h4 class="h4">24/7 Worldwide Marketplace</h4>
+            <p class="small">Buyers compare price &amp; quality anytime; firms sell far beyond domestic borders.</p>
+          </div>
+          <div class="vs-item perk">
+            <h4 class="h4">Low-Cost Suppliers &amp; Coordination</h4>
+            <p class="small">Live real-time link between a <strong>Shanghai factory</strong> and a <strong>Rapid City, South Dakota</strong> distribution center.</p>
+          </div>
+          <div class="vs-item perk">
+            <h4 class="h4">Scalable Models &amp; MIS Demand</h4>
+            <p class="small"><strong>Google &amp; eBay</strong> replicate models globally without rebuilding fixed-cost IS; outsourcing speeds builds &amp; boosts <strong>MIS/IT jobs</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>So what does this look like in practice? Let’s examine both sides carefully.</p>
+    <p><b>Challenges:</b> Competition is no longer bounded by borders. In the U.S. (textbook data), roughly <b>7 million manufacturing jobs</b> shifted offshore (bringing manufacturing below 12% of the workforce), and ~<b>300,000 tradable service jobs per year</b> were affected — in architecture, finance, call centers, consulting, engineering, and radiology. Crucially, however, the U.S. also added roughly <b>33 million new service jobs</b>. The core story is a shift in <i>location and required skills</i>, not the disappearance of all jobs. Meanwhile, firms face relentless price and product pressure.</p>
+    <p><b>Opportunities:</b> A 24/7 global marketplace; instant supplier coordination (for example, a factory in <b>Shanghai</b> linked live to a distribution center in <b>Rapid City, South Dakota</b>); and scalable Internet models — textbook examples <b>Google and eBay</b> scale globally without rebuilding costly fixed IS infrastructure in every country. Outsourcing also speeds up system development and increases demand for MIS/IT talent.</p>
+    <p class="tr">Spoken modern analogy for class: Today, students see this same scalable platform logic with regional champions like <b>Grab</b> and <b>Shopee</b>.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 17 · 3.4 Actionable Takeaways -->
+<section class="slide" data-sec="3" data-secname="03 · A Flattened World" data-short="Takeaways" data-title="Actionable Takeaways in a Flat World" data-who="Thành" data-code="3.4">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>03 · Strategic Response</span><span class="sep">/</span><span class="who">Thành → Chí Kiên</span></div>
+      <h2 class="title">How to Thrive in a <span class="hl">Flattened World</span></h2>
+      <p class="lead">Practical strategies for future graduates entering the workforce and for firms competing globally.</p>
+    </div>
+
+    <div class="s17-grid">
+      <div class="panel hot tb takeaway-card rv" style="--d:1">
+        <div>
+          <span class="tag cy" style="margin-bottom:calc(var(--u)*1.2)">For Students &amp; Workers</span>
+          <h3 class="h3" style="font-size:max(20px,calc(var(--u)*3.1))">Build Skills That Are <span class="c-cyan">Hard to Outsource</span></h3>
+        </div>
+        <ul class="ticks body">
+          <li>Combine strong <strong>education</strong> with <strong>real-world experience</strong>.</li>
+          <li>Move beyond routine, scriptable tasks easily performed at lower cost abroad.</li>
+          <li>Cultivate business-tech fluency, problem-solving, communication &amp; judgment.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip"><i></i>High-Level Skills</span>
+          <span class="chip"><i></i>MIS Fluency</span>
+          <span class="chip"><i></i>Experience</span>
+        </div>
+      </div>
+
+      <div class="panel am-hot tb am takeaway-card rv" style="--d:2">
+        <div>
+          <span class="tag am" style="margin-bottom:calc(var(--u)*1.2)">For Businesses &amp; Leaders</span>
+          <h3 class="h3" style="font-size:max(20px,calc(var(--u)*3.1))">Don’t Just Buy Tech — <span class="c-amber">Integrate It</span></h3>
+        </div>
+        <ul class="ticks am body">
+          <li>Avoid competing purely in markets easily undercut by offshore cost advantages.</li>
+          <li>Align <strong>Information Systems</strong> deeply with your <strong>people and workflows</strong>.</li>
+          <li>Use global connectivity to coordinate faster, serve better, and innovate continuously.</li>
+        </ul>
+        <div class="chips">
+          <span class="chip am"><i></i>Workflow Integration</span>
+          <span class="chip am"><i></i>Value Differentiation</span>
+          <span class="chip am"><i></i>People First</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch rv" style="--d:3">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Convergence</span>
+        <span>Mobile erased <strong>time barriers</strong> (P2) + Internet flattened <strong>geography</strong> (P3) → What emerging company puts all three pieces together?</span>
+      </div>
+      <span class="next-tag">Next: Chí Kiên · Digital Firm →</span>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>So what should we take away from Part 3?</p>
+    <p>For <b>students and future workers</b>: build high-level skills through education and real experience — capabilities that cannot easily be outsourced. For <b>businesses</b>: avoid markets easily undercut by offshore costs, and integrate Information Systems into your people and workflows instead of simply buying software.</p>
+    <p class="tr">Transition to Part 4 (Chí Kiên): “Mobile technology erased timing barriers in Part 2, and the Internet flattened geographical barriers in Part 3. Put all three pieces together — what does the emerging company of today actually look like? Chí Kiên will wrap up our journey with the Emerging Digital Firm.”</p>
+  </aside>
+</section>
+
+<!-- SLIDE 18 · 4.1 WHAT? Defining the Digital Firm -->
+<section class="slide" data-sec="4" data-secname="04 · The Emerging Digital Firm" data-short="WHAT: Digital Firm" data-title="WHAT? Defining the Digital Firm" data-who="Chí Kiên" data-code="4.1">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>04 · The Emerging Digital Firm · 1. WHAT?</span><span class="sep">/</span><span class="who">Chí Kiên</span></div>
+      <h2 class="title"><span class="hl">WHAT</span> Is a Digital Firm?</h2>
+      <p class="lead">Using technology alone isn’t enough — a digital firm mediates nearly all significant relationships digitally.</p>
+    </div>
+
+    <div class="s18-grid">
+      <div class="pillars-4">
+        <div class="panel hot tb rv" style="--d:1;gap:calc(var(--u)*.7);justify-content:space-between">
+          <span class="mono c-cyan xs">PILLAR 01</span>
+          <h3 class="h3">Digital Relationships</h3>
+          <p class="small">Nearly all significant ties with <strong>customers, suppliers &amp; employees</strong> are digitally enabled and mediated.</p>
+        </div>
+        <div class="panel tb rv" style="--d:2;gap:calc(var(--u)*.7);justify-content:space-between">
+          <span class="mono c-ct xs">PILLAR 02</span>
+          <h3 class="h3">Digital Core Processes</h3>
+          <p class="small">Core business processes run across <strong>digital networks</strong> spanning one or multiple organizations.</p>
+        </div>
+        <div class="panel tb am rv" style="--d:3;gap:calc(var(--u)*.7);justify-content:space-between">
+          <span class="mono c-amber xs">PILLAR 03</span>
+          <h3 class="h3">Digital Asset Management</h3>
+          <p class="small">Key corporate assets — <strong>IP, core competencies, finance &amp; HR</strong> — are managed through digital means.</p>
+        </div>
+        <div class="panel tb gr rv" style="--d:4;gap:calc(var(--u)*.7);justify-content:space-between">
+          <span class="mono c-green xs">PILLAR 04</span>
+          <h3 class="h3">Anytime, Anywhere Info</h3>
+          <p class="small">Information required for key business decisions is accessible <strong>anytime and anywhere</strong> in the firm.</p>
+        </div>
+      </div>
+
+      <div class="s18-right">
+        <div class="panel rv" style="--d:3;justify-content:center;gap:calc(var(--u)*1.6)">
+          <div>
+            <span class="label c"><span class="dot"></span>Key Concept · Remember This Term</span>
+            <h3 class="h3" style="margin:.45em 0 .35em">Business Processes</h3>
+            <p class="small">Sets of logically related tasks and behaviors producing specific business results:</p>
+          </div>
+          <div style="display:grid;gap:calc(var(--u)*.7)">
+            <div class="tl-row" style="grid-template-columns:auto 1fr;padding:calc(var(--u)*.75) calc(var(--u)*1.1)">
+              <span class="mono c-cyan xs">01</span><span class="small c-pure">Developing new products</span>
+            </div>
+            <div class="tl-row" style="grid-template-columns:auto 1fr;padding:calc(var(--u)*.75) calc(var(--u)*1.1)">
+              <span class="mono c-cyan xs">02</span><span class="small c-pure">Creating &amp; fulfilling orders</span>
+            </div>
+            <div class="tl-row" style="grid-template-columns:auto 1fr;padding:calc(var(--u)*.75) calc(var(--u)*1.1)">
+              <span class="mono c-cyan xs">03</span><span class="small c-pure">Creating marketing plans</span>
+            </div>
+            <div class="tl-row" style="grid-template-columns:auto 1fr;padding:calc(var(--u)*.75) calc(var(--u)*1.1)">
+              <span class="mono c-cyan xs">04</span><span class="small c-pure">Hiring employees</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel tight am-hot rv" style="--d:4;gap:calc(var(--u)*.6)">
+          <span class="label am"><span class="dot"></span>Result · Faster Sensing &amp; Response</span>
+          <div class="chips">
+            <span class="chip am"><i></i>Cisco Systems</span>
+            <span class="chip am"><i></i>3M</span>
+            <span class="chip am"><i></i>GE</span>
+          </div>
+          <span class="xs">Most traditional companies are still in transition toward full digital firms.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>When we talk about digital transformation, we often think about buying new software. But does simply using technology make a company a <b>digital firm</b>? To answer that, Part 4 explores four questions: <b>What, How, Why, and At What Cost.</b></p>
+    <p><b>WHAT:</b> A digital firm is an organization where nearly all significant business relationships — with customers, suppliers, and employees — are digitally enabled and mediated. It has four defining pillars: digital relationships, digital core business processes, digitally managed corporate assets (IP, core competencies, finance, HR), and decision info available anytime, anywhere.</p>
+    <p>Highlight the term <b>Business Processes</b>: logically related tasks that produce business results — like developing new products, creating and fulfilling orders, crafting marketing plans, and hiring employees.</p>
+    <p>Crucial nuance: a digital firm does <b>not</b> necessarily sell only digital products or eliminate physical factories. Examples like <b>Cisco Systems, 3M, and GE</b> sense and respond to market shifts much faster, though most firms are still transitioning.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 19 · 4.2 HOW? Time Shifting & Space Shifting -->
+<section class="slide" data-sec="4" data-secname="04 · The Emerging Digital Firm" data-short="HOW: Time &amp; Space" data-title="HOW? Time Shifting &amp; Space Shifting" data-who="Chí Kiên" data-code="4.2">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>04 · The Emerging Digital Firm · 2. HOW?</span><span class="sep">/</span><span class="who">Chí Kiên</span></div>
+      <h2 class="title"><span class="hl">HOW</span> Digital Firms Operate: Time &amp; Space</h2>
+    </div>
+
+    <div class="s19-grid">
+      <div class="s19-top">
+        <div class="panel hot tb rv" style="--d:1;gap:calc(var(--u)*.65)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="label c"><span class="dot"></span>Capability 01 · Time Shifting</span>
+            <span class="tag cy">24/7 Continuous</span>
+          </div>
+          <p class="body">Business operates <strong>24/7</strong>, moving beyond traditional 9-to-5 office hours.</p>
+          <div class="tag am" style="width:fit-content">≠ Exploiting employees to work 24 hrs/day!</div>
+        </div>
+
+        <div class="panel gr-hot tb gr rv" style="--d:2;gap:calc(var(--u)*.65)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span class="label gr"><span class="dot"></span>Capability 02 · Space Shifting</span>
+            <span class="tag gr">Global Workshop</span>
+          </div>
+          <p class="body">Work happens in a <strong>“global workshop”</strong> — wherever it is best accomplished, not confined to one office or country.</p>
+          <div class="tag dm" style="width:fit-content">Real-time digital handoffs across borders</div>
+        </div>
+      </div>
+
+      <!-- Diagram #7: Follow-the-Sun over NASA Day-Night Earth -->
+      <div class="fts-stage tb rv" style="--d:3">
+        <img class="bg" src="{{IMG:night}}" alt="Earth day and night cycle visualization">
+        <svg viewBox="0 0 1180 310" aria-label="Diagram 07: Follow-the-Sun 24/7 global engineering handoff across Americas, Europe, and Asia-Pacific">
+          <defs>
+            <marker id="arFts" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#00F0FF"/></marker>
+          </defs>
+          <rect x="20" y="16" width="380" height="28" fill="rgba(8,9,10,.78)" stroke="rgba(0,240,255,.35)"/>
+          <text x="34" y="34" fill="#00F0FF" font-family="JetBrains Mono,monospace" font-size="11.5" letter-spacing="1.6">DIAGRAM 07 · FOLLOW-THE-SUN MODEL</text>
+
+          <!-- Arcs linking 3 regional teams -->
+          <path d="M265,152 Q430,52 590,148" fill="none" stroke="#00F0FF" stroke-width="3" class="flowline" marker-end="url(#arFts)"/>
+          <path d="M625,148 Q795,52 945,152" fill="none" stroke="#00FF6A" stroke-width="3" class="flowline" marker-end="url(#arFts)"/>
+          <path d="M945,196 Q605,286 265,196" fill="none" stroke="#FFB300" stroke-width="2.6" stroke-dasharray="7 6" marker-end="url(#arFts)"/>
+
+          <text x="428" y="88" text-anchor="middle" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="11">LIVE HANDOFF →</text>
+          <text x="790" y="88" text-anchor="middle" fill="#00FF6A" font-family="JetBrains Mono,monospace" font-size="11">LIVE HANDOFF →</text>
+          <text x="605" y="274" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11">← CONTINUOUS 24/7 UPTIME LOOP</text>
+
+          <!-- Americas -->
+          <g transform="translate(115,126)">
+            <rect width="195" height="92" fill="rgba(8,12,18,.88)" stroke="#00F0FF" stroke-width="2"/>
+            <text x="97" y="28" text-anchor="middle" fill="#00F0FF" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.5">SHIFT 01 · AMERICAS</text>
+            <text x="97" y="55" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">08:00–16:00</text>
+            <text x="97" y="77" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="12.5">Regional Engineering Team</text>
+          </g>
+
+          <!-- Europe -->
+          <g transform="translate(495,126)">
+            <rect width="195" height="92" fill="rgba(8,12,18,.88)" stroke="#00FF6A" stroke-width="2"/>
+            <text x="97" y="28" text-anchor="middle" fill="#00FF6A" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.5">SHIFT 02 · EUROPE</text>
+            <text x="97" y="55" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">16:00–00:00</text>
+            <text x="97" y="77" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="12.5">System Monitoring &amp; Ops</text>
+          </g>
+
+          <!-- Asia-Pacific -->
+          <g transform="translate(872,126)">
+            <rect width="195" height="92" fill="rgba(8,12,18,.88)" stroke="#FFB300" stroke-width="2"/>
+            <text x="97" y="28" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11" letter-spacing="1.5">SHIFT 03 · ASIA-PACIFIC</text>
+            <text x="97" y="55" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">00:00–08:00</text>
+            <text x="97" y="77" text-anchor="middle" fill="#A6AEBA" font-family="Exo 2,sans-serif" font-size="12.5">Overnight Support &amp; QA</text>
+          </g>
+
+          <!-- Clock ticks label -->
+          <rect x="445" y="16" width="296" height="28" fill="rgba(8,9,10,.78)" stroke="rgba(255,179,0,.4)"/>
+          <text x="593" y="34" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11">UTC ILLUSTRATIVE HANDOFF</text>
+        </svg>
+        <div class="credit">{{CREDIT:night}}</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Compared to traditional companies, digital firms unlock two distinctive capabilities: <b>Time Shifting</b> and <b>Space Shifting</b>.</p>
+    <p><b>Time Shifting</b> means business operations run continuously 24/7, beyond standard 9-to-5 office hours. Add a lighthearted reminder here: <i>that does NOT mean exploiting employees to work 24 hours a day!</i> (We’ll call back to this in Slide 21 on ethics.)</p>
+    <p><b>Space Shifting</b> means work happens in a “global workshop” — wherever it is best accomplished, unrestricted by one office or country.</p>
+    <p>The <b>Follow-the-Sun</b> model illustrates both at once: regional engineering teams across global time zones hand off system monitoring continuously, maintaining 24/7 uptime through real-time information sharing and coordination.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 20 · 4.3 WHY? Interdependence & 6 Strategic Objectives -->
+<section class="slide" data-sec="4" data-secname="04 · The Emerging Digital Firm" data-short="WHY: 6 Objectives" data-title="WHY? Interdependence &amp; 6 Strategic Objectives" data-who="Chí Kiên" data-code="4.3">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>04 · The Emerging Digital Firm · 3. WHY?</span><span class="sep">/</span><span class="who">Chí Kiên</span></div>
+      <h2 class="title"><span class="hl">WHY</span> Firms Invest: Strategy Meets IS</h2>
+      <p class="lead">What a business wants to do in five years increasingly depends on what its information systems can do today.</p>
+    </div>
+
+    <div class="why-layout">
+      <!-- Diagram #8: Figure 1.2 Two-Way Interdependence -->
+      <div class="panel hot tb rv" style="--d:1;gap:calc(var(--u)*.9)">
+        <span class="label c"><span class="dot"></span>Diagram 08 · Figure 1.2 Interdependence</span>
+        <svg class="viz" viewBox="0 0 380 330" aria-label="Two-way interdependence between Business Firm (Strategy, Rules, Processes) and Information Systems (Hardware, Software, Data, Telecom)">
+          <defs>
+            <marker id="arB" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#00F0FF"/></marker>
+            <marker id="arA" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#FFB300"/></marker>
+          </defs>
+          <!-- Firm box -->
+          <rect x="26" y="16" width="328" height="106" fill="#0E141B" stroke="#00F0FF" stroke-width="2"/>
+          <text x="190" y="46" text-anchor="middle" fill="#00F0FF" font-family="JetBrains Mono,monospace" font-size="11.5" letter-spacing="2">BUSINESS FIRM</text>
+          <text x="190" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="22">Strategy · Rules</text>
+          <text x="190" y="102" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="16">&amp; Business Processes</text>
+
+          <!-- Two-way arrows -->
+          <line x1="145" y1="126" x2="145" y2="196" stroke="#00F0FF" stroke-width="3" class="flowline" marker-end="url(#arB)"/>
+          <line x1="235" y1="198" x2="235" y2="128" stroke="#FFB300" stroke-width="3" class="flowline" marker-end="url(#arA)"/>
+          <text x="130" y="166" text-anchor="end" fill="#7DF7FF" font-family="JetBrains Mono,monospace" font-size="11">DRIVES</text>
+          <text x="250" y="166" text-anchor="start" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11">ENABLES</text>
+
+          <!-- IS box -->
+          <rect x="26" y="206" width="328" height="108" fill="#14130D" stroke="#FFB300" stroke-width="2"/>
+          <text x="190" y="236" text-anchor="middle" fill="#FFB300" font-family="JetBrains Mono,monospace" font-size="11.5" letter-spacing="2">INFORMATION SYSTEMS</text>
+          <text x="190" y="266" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="21">Hardware · Software</text>
+          <text x="190" y="294" text-anchor="middle" fill="#E8ECF0" font-family="Exo 2,sans-serif" font-size="16">Data Mgmt · Telecom</text>
+        </svg>
+        <div class="xs" style="border-top:1px solid var(--line);padding-top:calc(var(--u)*.7)">
+          <strong>5-year horizon:</strong> Growing interdependence means IT choices shape business possibilities.
+        </div>
+      </div>
+
+      <!-- 6 Strategic Business Objectives -->
+      <div class="obj-grid rv" style="--d:2">
+        <div class="panel obj-card">
+          <div class="obj-num">1</div>
+          <div>
+            <h4 class="h4">Operational Excellence</h4>
+            <p class="xs" style="margin:.25em 0 .45em">Higher efficiency &amp; productivity.</p>
+            <span class="tag cy">Walmart · Retail Link</span>
+          </div>
+        </div>
+        <div class="panel obj-card">
+          <div class="obj-num">2</div>
+          <div>
+            <h4 class="h4">New Products, Services &amp; Models</h4>
+            <p class="xs" style="margin:.25em 0 .45em">Business innovation (callback to P1).</p>
+            <span class="tag cy">Apple · iPod → iTunes → iPhone</span>
+          </div>
+        </div>
+        <div class="panel obj-card">
+          <div class="obj-num">3</div>
+          <div>
+            <h4 class="h4">Customer &amp; Supplier Intimacy</h4>
+            <p class="xs" style="margin:.25em 0 .45em">Deeper engagement → ↑ revenue, ↓ cost.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:5px">
+              <span class="tag gr">Mandarin Oriental</span>
+              <span class="tag gr">JCPenney + TAL</span>
+            </div>
+          </div>
+        </div>
+        <div class="panel obj-card">
+          <div class="obj-num">4</div>
+          <div>
+            <h4 class="h4">Improved Decision Making</h4>
+            <p class="xs" style="margin:.25em 0 .45em">Accurate, real-time data (no fog bank).</p>
+            <span class="tag cy">Verizon · Digital Dashboard</span>
+          </div>
+        </div>
+        <div class="panel obj-card obj-gr">
+          <div class="obj-num" style="border-color:var(--green);color:var(--green);background:var(--green-dim)">5</div>
+          <div>
+            <h4 class="h4">Competitive Advantage</h4>
+            <p class="xs" style="margin:.25em 0 .45em">Doing #1–#4 better than rivals.</p>
+            <span class="tag gr">Apple · Walmart · UPS</span>
+          </div>
+        </div>
+        <div class="panel obj-card obj-am">
+          <div class="obj-num" style="border-color:var(--amber);color:var(--amber);background:var(--amber-dim)">6</div>
+          <div>
+            <h4 class="h4">Survival</h4>
+            <p class="xs" style="margin:.25em 0 .45em">Industry necessity &amp; legal compliance.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:5px">
+              <span class="tag am">Citibank ATM (1977)</span>
+              <span class="tag dm">TSCA 30y</span>
+              <span class="tag dm">Dodd-Frank 10y</span>
+              <span class="tag dm">SOX 5y</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p>Flexibility alone doesn’t explain why firms invest so heavily in IS. <b>Figure 1.2</b> shows growing two-way interdependence: what a firm wants to achieve in 5 years increasingly depends on what its IS (hardware, software, data management, telecom) can execute.</p>
+    <p>Firms invest to hit <b>six strategic business objectives</b>: (1) <b>Operational Excellence</b> — Walmart’s Retail Link; (2) <b>New Products, Services &amp; Business Models</b> — Apple’s iPod, iTunes, and iPhone; (3) <b>Customer &amp; Supplier Intimacy</b> — Mandarin Oriental for guests, JCPenney + TAL Apparel for suppliers; (4) <b>Improved Decision Making</b> — Verizon’s digital dashboard eliminating the fog bank; (5) <b>Competitive Advantage</b> — winning #1–4 better than rivals (Apple, Walmart, UPS); and (6) <b>Survival</b> — when Citibank introduced ATMs in 1977 it was an edge, then became mandatory industry baseline, plus data-retention laws: <b>TSCA (30 yrs)</b>, <b>Dodd-Frank (10 yrs)</b>, and <b>SOX (5 yrs)</b>.</p>
+    <p class="bk">Backup benchmarks for Q&amp;A: <b>Walmart FY2018</b> exceeded $500B revenue and $600/sq ft (vs. Target ~$425, others &lt;$200). <b>TAL Apparel</b> (Hong Kong) manufactures ~1/8 of all U.S. dress shirts, connecting directly to JCPenney sales data to run near-zero inventory.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 21 · 4.4 AT WHAT COST? 5 Moral Dimensions -->
+<section class="slide" data-sec="4" data-secname="04 · The Emerging Digital Firm" data-short="Ethics &amp; Cost" data-title="AT WHAT COST? 5 Moral Dimensions" data-who="Chí Kiên" data-code="4.4">
+  <div class="slide-inner with-foot">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>04 · The Emerging Digital Firm · 4. AT WHAT COST?</span><span class="sep">/</span><span class="who">Chí Kiên</span><span class="sep">/</span><span class="tag am">Big Picture · Ch. 4 Preview</span></div>
+      <h2 class="title"><span class="hl">AT WHAT COST?</span> Five Moral Dimensions</h2>
+      <p class="lead">Greater digital power carries greater ethical responsibility — previewed here from Chapter 4 (Part One).</p>
+    </div>
+
+    <div class="s21-grid">
+      <!-- Diagram #9: 5 Moral Dimensions Pentagon Hub -->
+      <div class="panel hot tb rv" style="--d:1;padding:calc(var(--u)*1.2)">
+        <div class="label c" style="padding-left:6px"><span class="dot"></span>Diagram 09 · Five Moral Dimensions of the Information Age</div>
+        <svg class="viz" viewBox="0 0 650 385" aria-label="Five moral dimensions surrounding the Information Age hub">
+          <!-- Concentric rings -->
+          <circle cx="325" cy="198" r="142" fill="none" stroke="#1E2630" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <circle cx="325" cy="198" r="96" fill="none" stroke="rgba(0,240,255,.16)" stroke-width="1"/>
+          <!-- Spokes -->
+          <line x1="325" y1="198" x2="325" y2="56" stroke="#00F0FF" stroke-width="1.8" class="flowline"/>
+          <line x1="325" y1="198" x2="520" y2="148" stroke="#7DF7FF" stroke-width="1.8" class="flowline"/>
+          <line x1="325" y1="198" x2="458" y2="332" stroke="#FFB300" stroke-width="1.8" class="flowline"/>
+          <line x1="325" y1="198" x2="192" y2="332" stroke="#00FF6A" stroke-width="1.8" class="flowline"/>
+          <line x1="325" y1="198" x2="130" y2="148" stroke="#FF3B4E" stroke-width="1.8" class="flowline"/>
+
+          <!-- Center Hub -->
+          <circle cx="325" cy="198" r="56" fill="#0B1117" stroke="#00F0FF" stroke-width="2.2"/>
+          <text x="325" y="191" text-anchor="middle" fill="#00F0FF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="14">INFORMATION</text>
+          <text x="325" y="210" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="14">AGE ETHICS</text>
+
+          <!-- 1 Top: Info Rights -->
+          <g transform="translate(215,14)">
+            <rect width="220" height="62" fill="#0D141A" stroke="#00F0FF" stroke-width="1.8"/>
+            <text x="110" y="26" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15">Information Rights</text>
+            <text x="110" y="47" text-anchor="middle" fill="#7DF7FF" font-family="Exo 2,sans-serif" font-size="13">&amp; obligations (privacy)</text>
+          </g>
+          <!-- 2 Right: Property Rights -->
+          <g transform="translate(432,116)">
+            <rect width="206" height="62" fill="#0D141A" stroke="#7DF7FF" stroke-width="1.8"/>
+            <text x="103" y="26" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15">Property Rights</text>
+            <text x="103" y="47" text-anchor="middle" fill="#7DF7FF" font-family="Exo 2,sans-serif" font-size="13">&amp; obligations (IP)</text>
+          </g>
+          <!-- 3 Bottom-right: Accountability -->
+          <g transform="translate(358,306)">
+            <rect width="234" height="64" fill="#14130D" stroke="#FFB300" stroke-width="1.8"/>
+            <text x="117" y="26" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15">Accountability &amp; Control</text>
+            <text x="117" y="48" text-anchor="middle" fill="#FFB300" font-family="Exo 2,sans-serif" font-size="13">Who is liable for harm?</text>
+          </g>
+          <!-- 4 Bottom-left: System Quality -->
+          <g transform="translate(58,306)">
+            <rect width="234" height="64" fill="#0C1713" stroke="#00FF6A" stroke-width="1.8"/>
+            <text x="117" y="26" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15">System Quality</text>
+            <text x="117" y="48" text-anchor="middle" fill="#00FF6A" font-family="Exo 2,sans-serif" font-size="13">Data accuracy &amp; reliability</text>
+          </g>
+          <!-- 5 Left: Quality of Life -->
+          <g transform="translate(12,116)">
+            <rect width="206" height="62" fill="#170E11" stroke="#FF3B4E" stroke-width="1.8"/>
+            <text x="103" y="26" text-anchor="middle" fill="#FFFFFF" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15">Quality of Life</text>
+            <text x="103" y="47" text-anchor="middle" fill="#FF8C97" font-family="Exo 2,sans-serif" font-size="13">Well-being &amp; social values</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Right: Digital Firm Responsibilities callback -->
+      <div class="resp-stack rv" style="--d:2">
+        <div class="panel tight" style="justify-content:center;gap:calc(var(--u)*.5);border-left:3px solid var(--cyan)">
+          <span class="label c">Callback · Time Shifting (Slide 19)</span>
+          <h4 class="h4">Respect Rest &amp; Working Hours</h4>
+          <p class="small">Operating 24/7 does <strong>not</strong> mean expecting employees to be always on call.</p>
+        </div>
+        <div class="panel tight" style="justify-content:center;gap:calc(var(--u)*.5);border-left:3px solid var(--green)">
+          <span class="label gr">Callback · Space Shifting (Slide 19)</span>
+          <h4 class="h4">Protect Data &amp; Work–Life Boundaries</h4>
+          <p class="small">Distributed work demands strong encryption, privacy safeguards &amp; healthy limits.</p>
+        </div>
+        <div class="panel tight" style="justify-content:center;gap:calc(var(--u)*.5);border-left:3px solid var(--amber)">
+          <span class="label am">Callback · Digital Integration</span>
+          <h4 class="h4">Ensure Reliability &amp; Accountability</h4>
+          <p class="small">Interconnected systems must maintain accurate data — and clear liability when failures harm users.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="punch am rv" style="--d:3">
+      <div class="p-left">
+        <span class="label"><span class="dot"></span>Scope Note</span>
+        <span>Extended perspective from <strong>Chapter 4 (Part One)</strong> — stronger technology demands stronger ethical responsibility.</span>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="cue">[Explicitly state this scope line so evaluators know we aren’t accidentally mixing chapters:]</p>
+    <p>“This is an extended perspective previewed from <b>Chapter 4 in Part One</b> — because the stronger the technology, the greater our ethical responsibility.”</p>
+    <p>The <b>five moral dimensions of the information age</b> cover: (1) Information rights &amp; obligations (privacy), (2) Property rights &amp; obligations (intellectual property), (3) Accountability &amp; control (who is liable for harm), (4) System quality (data accuracy &amp; reliability), and (5) Quality of life (human well-being &amp; social values).</p>
+    <p>Connect directly back to Slide 19: <b>Time shifting</b> lets firms run 24/7, but employees still deserve rest and clear working hours. <b>Space shifting</b> enables remote flexibility, but firms must protect sensitive data and work–life boundaries. And <b>digital integration</b> requires reliability and accountability when errors happen.</p>
+  </aside>
+</section>
+
+<!-- SLIDE 22 · 5.0 Conclusion & 60s Recap -->
+<section class="slide" data-sec="5" data-secname="05 · Conclusion &amp; Wrap-Up" data-short="Conclusion" data-title="Conclusion: Complementary Assets &amp; Recap" data-who="Hminh" data-code="5.0">
+  <div class="slide-inner">
+    <div class="s-head rv" style="--d:0">
+      <div class="kicker"><span>05 · Conclusion &amp; Wrap-Up</span><span class="sep">/</span><span class="who">Chí Kiên → Hminh</span></div>
+      <h2 class="title">Technology Alone <span class="hl">Cannot Win</span></h2>
+      <p class="lead">Closing the loop: success requires complementary assets, tech-literate leadership, and ethical stewardship.</p>
+    </div>
+
+    <div class="s22-grid">
+      <div class="s22-top">
+        <div class="panel hot tb rv" style="--d:1;justify-content:space-between;gap:calc(var(--u)*1.3)">
+          <div>
+            <span class="label c" style="margin-bottom:.5em"><span class="dot"></span>Complementary Assets · Key Reality Check</span>
+            <h3 class="h3" style="font-size:max(18px,calc(var(--u)*2.75))">Why Legacy Tech &amp; Low Tech Literacy Hold Giants Back</h3>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--u)*1.0)">
+            <div style="border:1px solid rgba(255,59,78,.35);background:var(--red-dim);padding:calc(var(--u)*1.1)">
+              <div class="stat sm c-red">&gt;100</div>
+              <div class="xs" style="color:#fff">Booking systems in London (“spaghetti balls”)</div>
+              <div class="mono xs c-dim" style="margin-top:4px">Deutsche Bank</div>
+            </div>
+            <div style="border:1px solid rgba(255,179,0,.35);background:var(--amber-dim);padding:calc(var(--u)*1.1)">
+              <div class="stat sm c-amber">6%</div>
+              <div class="xs" style="color:#fff">Bank board members with tech backgrounds</div>
+              <div class="mono xs c-dim" style="margin-top:4px">Accenture</div>
+            </div>
+            <div style="border:1px solid rgba(255,179,0,.35);background:var(--amber-dim);padding:calc(var(--u)*1.1)">
+              <div class="stat sm c-amber">3%</div>
+              <div class="xs" style="color:#fff">Bank CEOs with tech backgrounds</div>
+              <div class="mono xs c-dim" style="margin-top:4px">Accenture</div>
+            </div>
+          </div>
+          <p class="small">Real value requires synchronizing <strong>business models, processes, culture &amp; tech-literate leadership</strong> — while protecting <strong>people, data &amp; society</strong>.</p>
+        </div>
+
+        <div class="ph tb rv" style="--d:2">
+          <img src="{{IMG:db}}" alt="Deutsche Bank Twin Towers in Frankfurt">
+          <div class="scan"></div>
+          <div class="badge"><span class="tag rd">Legacy Complexity Case</span></div>
+          <div class="cap"><b>DEUTSCHE BANK · FRANKFURT</b>{{CREDIT:db}}</div>
+        </div>
+      </div>
+
+      <!-- 60s Recap Strip -->
+      <div class="rv" style="display:grid;gap:calc(var(--u)*.9);--d:3">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="label c"><span class="dot"></span>60-Second Journey Recap</span>
+          <span class="tag gr">Class Q&amp;A Open · Thank You!</span>
+        </div>
+        <div class="recap-grid">
+          <div class="recap-cell">
+            <span class="mono c-cyan xs">00 · HOST</span>
+            <strong class="xs" style="color:#fff">Foundation</strong>
+            <span class="xs">Data/Info · IS ≠ IT (3 dims) · PCL Cloud</span>
+          </div>
+          <div class="recap-cell">
+            <span class="mono c-cyan xs">01 · MIKE</span>
+            <strong class="xs" style="color:#fff">5 Shifts</strong>
+            <span class="xs">3 Forces · Domino effect → Digital Firm</span>
+          </div>
+          <div class="recap-cell">
+            <span class="mono c-amber xs">02 · KIN</span>
+            <strong class="xs" style="color:#fff">Mobile Test</strong>
+            <span class="xs">Front-end gateway + Iceberg backend</span>
+          </div>
+          <div class="recap-cell">
+            <span class="mono c-green xs">03 · THÀNH</span>
+            <strong class="xs" style="color:#fff">Flat World</strong>
+            <span class="xs">Near-zero costs · Shifts &amp; global scale</span>
+          </div>
+          <div class="recap-cell">
+            <span class="mono c-ct xs">04 · CHÍ KIÊN</span>
+            <strong class="xs" style="color:#fff">Digital Firm</strong>
+            <span class="xs">Time/Space · 6 Goals · 5 Moral Dims</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p><b>Closing the loop — Complementary Assets:</b> Technology alone cannot generate profit. Remember <b>Deutsche Bank’s “spaghetti balls”</b> — over 100 separate booking systems in London — and <b>Accenture’s</b> finding that only <b>6%</b> of bank board members and <b>3%</b> of CEOs had technology backgrounds. Success demands aligned business models, processes, culture, and tech-literate leadership — plus protecting people, data, and society.</p>
+    <p><b>60-Second Recap (Hminh):</b> We started with data vs. information, IT vs. IS, and the three dimensions of an information system. Mike walked us through the three forces and five domino changes reshaping business. Kin tested whether an iPhone can run a company — a powerful front-end tool backed by strong enterprise systems underneath. Thành explained how lower cross-border costs leveled the global playing field. Finally, Chí Kiên wrapped up with the digital firm: time and space shifting, the six strategic objectives, and the ethical duties that come with them.</p>
+    <p class="tr">Closing handover: “That completes Group 2’s presentation on Chapter 1.1. Thank you for listening — we’ll now open the floor for Class Q&amp;A.”</p>
+  </aside>
+</section>

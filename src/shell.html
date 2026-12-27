@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIS · Chapter 1: Information Systems in Global Business Today (Part 1)</title>
+<style>
+{{FONTS_CSS}}
+{{STYLE_CSS}}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ═══ SIDEBAR SECTION RAIL (Neon Carbon) ═══ -->
+  <aside class="sidebar" aria-label="Presentation sections">
+    <button type="button" class="brand" id="brandHome" title="Return to Slide 01 (Home)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5"/>
+        <line x1="12" y1="2" x2="12" y2="22"/>
+      </svg>
+    </button>
+
+    <nav class="sec-nav" aria-label="Module shortcuts">
+      <button type="button" class="sec-btn active" data-sec="0" aria-label="00 Opening and Foundation">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        <span class="n">00</span>
+        <span class="tip">00 · Opening &amp; Foundation</span>
+      </button>
+      <button type="button" class="sec-btn" data-sec="1" aria-label="01 What's New in MIS">
+        <svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+        <span class="n">01</span>
+        <span class="tip">01 · What’s New in MIS</span>
+      </button>
+      <button type="button" class="sec-btn" data-sec="2" aria-label="02 The iPhone Test">
+        <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <span class="n">02</span>
+        <span class="tip">02 · The iPhone Test</span>
+      </button>
+      <button type="button" class="sec-btn" data-sec="3" aria-label="03 A Flattened World">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <span class="n">03</span>
+        <span class="tip">03 · A Flattened World</span>
+      </button>
+      <button type="button" class="sec-btn" data-sec="4" aria-label="04 The Emerging Digital Firm">
+        <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        <span class="n">04</span>
+        <span class="tip">04 · Emerging Digital Firm</span>
+      </button>
+      <button type="button" class="sec-btn" data-sec="5" aria-label="05 Conclusion and Wrap-Up">
+        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        <span class="n">05</span>
+        <span class="tip">05 · Conclusion &amp; Recap</span>
+      </button>
+    </nav>
+
+    <div class="sb-count">
+      <b id="sbCurr">01</b>
+      <span id="sbTotal">/22</span>
+    </div>
+  </aside>
+
+  <!-- ═══ HUD HEADER (Cockpit Chrome) ═══ -->
+  <header class="hud">
+    <div class="hud-left">
+      <div class="hud-title">MIS · Ch. 1.1</div>
+      <div class="hud-crumb" id="hudCrumb"><span>&gt;</span> 00 · Opening <span>&gt;</span> Title &amp; Hook</div>
+    </div>
+
+    <div class="hud-right">
+      <div class="hud-stat pres">SPEAKER <span class="who-val" id="hudWho">Hminh</span></div>
+      <div class="hud-div"></div>
+      <button type="button" class="hbtn" id="prevBtn" aria-label="Previous slide" title="Previous Slide (←)">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="counter" aria-live="polite"><b id="curr">01</b> <span>/</span> <span id="total">22</span></div>
+      <button type="button" class="hbtn" id="nextBtn" aria-label="Next slide" title="Next Slide (→ / Space)">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="hud-div"></div>
+      <button type="button" class="hbtn" id="ovBtn" aria-label="Slide overview" title="Slide Overview (O)">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      </button>
+      <button type="button" class="hbtn" id="notesBtn" aria-label="Toggle speaker notes" title="Speaker Notes (N)">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+        <span>N</span>
+      </button>
+      <button type="button" class="hbtn" id="fsBtn" aria-label="Toggle fullscreen" title="Fullscreen Mode (F)">
+        <svg viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+      </button>
+      <button type="button" class="hbtn" id="helpBtn" aria-label="Keyboard shortcuts" title="Shortcuts (?)">?</button>
+    </div>
+  </header>
+
+  <!-- ═══ ADAPTIVE SLIDE STAGE ═══ -->
+  <main class="stage" id="stage" aria-live="polite">
+{{SLIDES_HTML}}
+  </main>
+
+  <!-- ═══ BOTTOM STATUS & PROGRESS BAR ═══ -->
+  <footer class="status">
+    <div class="st-sec">
+      <span class="live-dot"></span>
+      <b id="stSec">00 · Opening &amp; Foundation</b>
+    </div>
+    <div class="progress" id="progress" aria-label="Presentation progress"></div>
+    <div class="st-keys">
+      <kbd>←</kbd><kbd>→</kbd> Slide
+      <kbd>N</kbd> Notes
+      <kbd>O</kbd> Overview
+      <kbd>F</kbd> Fullscreen
+      <kbd>?</kbd> Help
+    </div>
+  </footer>
+</div>
+
+<!-- ═══ OVERLAYS ═══ -->
+<div class="veil" id="veil"></div>
+
+<div class="overview" id="overview" role="dialog" aria-modal="true" aria-label="Slide overview">
+  <div class="ov-head">
+    <span class="label c"><span class="dot"></span>Slide Index · 22 Slides (Click to Jump)</span>
+    <button type="button" class="hbtn" id="ovClose">ESC</button>
+  </div>
+  <div class="ov-grid" id="ovGrid"></div>
+</div>
+
+<section class="notes-drawer" id="notesDrawer" aria-label="Speaker notes">
+  <div class="nd-head">
+    <span class="label c"><span class="dot"></span>Speaker Notes · <span id="ndTitle">Slide 01</span></span>
+    <span class="who" id="ndWho">Speaker: Hminh</span>
+    <button type="button" class="hbtn" id="ndClose">ESC</button>
+  </div>
+  <div class="nd-body" id="ndBody"></div>
+</section>
+
+<div class="help" id="helpModal" role="dialog" aria-modal="true" aria-label="Keyboard shortcuts">
+  <div class="help-head">
+    <h3>Presentation Shortcuts</h3>
+    <button type="button" class="hbtn" id="helpClose">ESC</button>
+  </div>
+  <dl>
+    <dt><kbd>→</kbd> <kbd>Space</kbd> <kbd>PgDn</kbd></dt><dd>Next slide</dd>
+    <dt><kbd>←</kbd> <kbd>Shift+Space</kbd> <kbd>PgUp</kbd></dt><dd>Previous slide</dd>
+    <dt><kbd>Home</kbd> / <kbd>End</kbd></dt><dd>First / last slide</dd>
+    <dt><kbd>0–9</kbd> + <kbd>Enter</kbd></dt><dd>Jump directly to slide number</dd>
+    <dt><kbd>N</kbd></dt><dd>Toggle speaker notes drawer</dd>
+    <dt><kbd>O</kbd> / <kbd>M</kbd> / <kbd>G</kbd></dt><dd>Toggle slide overview index</dd>
+    <dt><kbd>F</kbd></dt><dd>Toggle fullscreen presentation mode</dd>
+    <dt><kbd>B</kbd></dt><dd>Blackout screen (pause attention)</dd>
+    <dt><kbd>?</kbd> / <kbd>H</kbd></dt><dd>Show or hide this shortcut guide</dd>
+    <dt><kbd>Esc</kbd></dt><dd>Close active overlay / exit fullscreen</dd>
+  </dl>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="goto" id="gotoBox"></div>
+<div class="blackout" id="blackout"></div>
+
+<script>
+{{APP_JS}}
+</script>
+</body>
+</html>
